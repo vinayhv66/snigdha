@@ -1,281 +1,259 @@
-'use client';
-
-import React, { useState } from 'react';
+import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
-import { useParams, notFound } from 'next/navigation';
-import { PRODUCTS, Product, ProductVariant } from '@/data/products';
-import { useCart } from '@/context/CartContext';
+import { notFound } from 'next/navigation';
+import { PRODUCTS } from '@/data/products';
 import { JewelryHeader } from '@/components/JewelryHeader';
 import { Footer } from '@/components/Footer';
-import { CartDrawer } from '@/components/CartDrawer';
-import { Star, ShieldCheck, Sparkles, Droplet, Trees, Flame, Check, ArrowRight, Award, ChevronLeft, MapPin, Heart } from 'lucide-react';
+import { ProductDetailClient } from '@/components/ProductDetailClient';
+import { Star, ShieldCheck, Trees, Flame, Award, MapPin } from 'lucide-react';
 
-export default function ProductDetailPage() {
-  const params = useParams();
-  const id = params?.id as string;
+export function generateStaticParams() {
+  return PRODUCTS.map((product) => ({
+    id: product.id,
+  }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ id: string }>;
+}): Promise<Metadata> {
+  const { id } = await params;
   const product = PRODUCTS.find((p) => p.id === id);
 
   if (!product) {
-    return (
-      <div style={{ padding: '6rem 2rem', textAlign: 'center' }}>
-        <h2>Product not found</h2>
-        <Link href="/shop" style={{ color: 'var(--wood-brown)', textDecoration: 'underline', marginTop: '1rem', display: 'inline-block' }}>
-          Back to Shop Catalog
-        </Link>
-      </div>
-    );
+    return {
+      title: 'Product Not Found | Snigdha Pure Oils',
+      robots: { index: false, follow: false },
+    };
   }
 
-  return <ProductDetailContent product={product} />;
+  return {
+    title: `${product.name} (${product.subtitle}) | Snigdha Pure Oils`,
+    description: `${product.shortDesc} Available in ${product.variants.map((v) => v.volume).join(', ')}. Pressed in wooden mills in ${product.origin}.`,
+    alternates: {
+      canonical: `https://snigdhaoils.com/products/${product.id}`,
+    },
+    openGraph: {
+      title: `${product.name} | Snigdha Pure Wood-Pressed Oils`,
+      description: product.shortDesc,
+      url: `https://snigdhaoils.com/products/${product.id}`,
+      images: [{ url: product.image, width: 1200, height: 1200, alt: product.name }],
+    },
+    robots: {
+      index: true,
+      follow: true,
+    },
+  };
 }
 
-function ProductDetailContent({ product }: { product: Product }) {
-  const { addToCart } = useCart();
-  const [selectedVariant, setSelectedVariant] = useState<ProductVariant>(product.variants[0]);
-  const [qty, setQty] = useState(1);
-  const [isSubscribe, setIsSubscribe] = useState(false);
+export default async function ProductDetailPage({
+  params,
+}: {
+  params: Promise<{ id: string }>;
+}) {
+  const { id } = await params;
+  const product = PRODUCTS.find((p) => p.id === id);
 
-  const price = isSubscribe 
-    ? Math.round(selectedVariant.price * 0.85) 
-    : selectedVariant.price;
+  if (!product) {
+    notFound();
+  }
 
-  const handleAdd = () => {
-    addToCart(product, selectedVariant, qty);
+  const defaultVariant = product.variants[1] || product.variants[0];
+
+  const productJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'Product',
+    name: product.name,
+    image: `https://snigdhaoils.com${product.image}`,
+    description: product.longDesc,
+    brand: {
+      '@type': 'Brand',
+      name: 'Snigdha',
+    },
+    offers: {
+      '@type': 'Offer',
+      price: String(defaultVariant.price),
+      priceCurrency: 'INR',
+      availability: 'https://schema.org/InStock',
+      url: `https://snigdhaoils.com/products/${product.id}`,
+    },
+    aggregateRating: {
+      '@type': 'AggregateRating',
+      ratingValue: String(product.rating),
+      reviewCount: String(product.reviewsCount),
+      bestRating: '5',
+      worstRating: '1',
+    },
   };
 
   return (
     <div className="snigdha-app">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(productJsonLd).replace(/</g, '\\u003c'),
+        }}
+      />
+
       <JewelryHeader />
 
-      <main style={{ padding: '2rem 0 6rem', background: 'var(--bg-main)' }}>
+      <main style={{ padding: '24px 0 64px', background: 'var(--bg-main)' }}>
         <div className="container-luxe">
-          {/* Breadcrumb Navigation */}
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.82rem', color: 'var(--text-muted)', marginBottom: '2rem' }}>
-            <Link href="/" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.25rem' }}>
-              Home
-            </Link>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '13px', color: 'var(--text-muted)', marginBottom: '20px', flexWrap: 'wrap' }}>
+            <Link href="/">Home</Link>
             <span>/</span>
             <Link href="/shop">Our Oils</Link>
             <span>/</span>
             <span style={{ color: 'var(--primary-forest-dark)', fontWeight: 700 }}>{product.name}</span>
           </div>
 
-          {/* Product Showcase Grid (2-Column PDP) */}
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1.1fr', gap: '4rem', alignItems: 'flex-start', marginBottom: '5rem' }}>
-            {/* Left Column: Contained Media Card */}
-            <div style={{ background: '#ffffff', borderRadius: 'var(--radius-lg)', border: '1.5px solid var(--border-refined)', padding: '2.5rem', position: 'sticky', top: '100px', boxShadow: 'var(--shadow-card)', textAlign: 'center' }}>
-              <div style={{ width: '100%', height: '380px', borderRadius: 'var(--radius-md)', overflow: 'hidden', background: 'var(--bg-subtle)', marginBottom: '1.5rem', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                <Image 
-                  src={product.image} 
-                  alt={product.name} 
-                  width={340}
-                  height={340}
-                  style={{ maxHeight: '100%', maxWidth: '100%', objectFit: 'contain', padding: '1rem' }}
+          <div className="responsive-pdp-grid" style={{ marginBottom: '40px' }}>
+            <div
+              style={{
+                background: '#ffffff',
+                borderRadius: '16px',
+                border: '1px solid var(--border-refined)',
+                padding: '20px',
+                boxShadow: 'var(--shadow-subtle)',
+                textAlign: 'center',
+              }}
+            >
+              <div
+                style={{
+                  width: '100%',
+                  height: 'clamp(240px, 42vw, 360px)',
+                  borderRadius: '12px',
+                  overflow: 'hidden',
+                  background: 'var(--bg-subtle)',
+                  marginBottom: '16px',
+                  position: 'relative',
+                }}
+              >
+                <Image
+                  src={product.image}
+                  alt={product.name}
+                  fill
+                  style={{ objectFit: 'contain', padding: '16px' }}
+                  sizes="(max-width: 767px) 92vw, 480px"
                   priority
                 />
               </div>
 
-              {/* Official Seals */}
-              <div style={{ display: 'flex', justifyContent: 'center', gap: '1rem', alignItems: 'center' }}>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', background: 'var(--primary-forest-surface)', padding: '0.45rem 1rem', borderRadius: 'var(--radius-pill)', fontSize: '0.8rem', fontWeight: 800, color: 'var(--primary-forest)' }}>
-                  <Award size={15} />
-                  <span>100% Organic Western Ghats</span>
+              <div style={{ display: 'flex', justifyContent: 'center', gap: '10px', flexWrap: 'wrap' }}>
+                <div style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', background: 'var(--primary-forest-surface)', padding: '6px 12px', borderRadius: '8px', fontSize: '12px', fontWeight: 600, color: 'var(--primary-forest)' }}>
+                  <Award size={14} />
+                  <span>100% Unrefined</span>
                 </div>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', background: 'var(--bg-subtle)', padding: '0.45rem 1rem', borderRadius: 'var(--radius-pill)', fontSize: '0.8rem', fontWeight: 800, color: 'var(--veg-green)' }}>
-                  <ShieldCheck size={15} />
-                  <span>100% Vegetarian Dot</span>
+                <div style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', background: 'var(--bg-subtle)', padding: '6px 12px', borderRadius: '8px', fontSize: '12px', fontWeight: 600, color: 'var(--veg-green)' }}>
+                  <ShieldCheck size={14} />
+                  <span>Lab Tested Batch</span>
                 </div>
               </div>
             </div>
 
-            {/* Right Column: PDP Conversion Funnel */}
-            <div style={{ textAlign: 'left' }}>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', marginBottom: '0.6rem' }}>
-                <span className="luxe-tag">{product.badge}</span>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '0.25rem', color: 'var(--gold-accent)', fontWeight: 700, fontSize: '0.88rem' }}>
+            <div>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '10px', flexWrap: 'wrap' }}>
+                <span className="luxe-tag">{product.origin}</span>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '4px', color: 'var(--gold-accent)', fontWeight: 700, fontSize: '13.5px' }}>
                   <Star size={14} fill="currentColor" />
                   <span>{product.rating}</span>
-                  <span style={{ color: 'var(--text-light)', fontSize: '0.8rem' }}>({product.reviewsCount} Verified Reviews)</span>
+                  <span style={{ color: 'var(--text-light)', fontSize: '12.5px' }}>({product.reviewsCount} reviews)</span>
                 </div>
               </div>
 
-              <h1 style={{ fontSize: '2.6rem', color: 'var(--primary-forest-dark)', marginBottom: '0.4rem' }}>
+              <h1 style={{ fontSize: 'clamp(1.85rem, 3.8vw, 2.5rem)', color: 'var(--primary-forest-dark)', marginBottom: '4px', lineHeight: 1.15 }}>
                 {product.name}
               </h1>
 
-              <p style={{ fontSize: '1rem', color: 'var(--wood-brown)', fontWeight: 700, marginBottom: '1.25rem' }}>
+              <p style={{ fontSize: '14.5px', color: 'var(--wood-brown)', fontWeight: 600, marginBottom: '12px' }}>
                 {product.subtitle}
               </p>
 
-              <p style={{ fontSize: '0.96rem', color: 'var(--text-muted)', lineHeight: '1.7', marginBottom: '2rem' }}>
+              <p style={{ fontSize: '15px', color: 'var(--text-muted)', lineHeight: 1.65, marginBottom: '20px' }}>
                 {product.longDesc}
               </p>
 
-              {/* Volume Selection Pills */}
-              <div style={{ marginBottom: '1.75rem' }}>
-                <label style={{ display: 'block', fontSize: '0.78rem', fontWeight: 800, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--wood-brown)', marginBottom: '0.6rem' }}>
-                  Select Net Bottle Volume:
-                </label>
-                <div style={{ display: 'flex', gap: '0.6rem', flexWrap: 'wrap' }}>
-                  {product.variants.map((v) => (
-                    <button
-                      key={v.sku}
-                      className={`volume-pill ${selectedVariant.sku === v.sku ? 'active' : ''}`}
-                      onClick={() => setSelectedVariant(v)}
-                      style={{ padding: '0.6rem 1.25rem', fontSize: '0.88rem' }}
-                    >
-                      {v.volume} — ₹{v.price}
-                    </button>
-                  ))}
-                </div>
-              </div>
+              <ProductDetailClient product={product} />
 
-              {/* Subscribe & Save Switcher (Hims/Anveshan Model) */}
-              <div style={{ background: '#ffffff', border: '1.5px solid var(--border-refined)', borderRadius: 'var(--radius-md)', padding: '1.25rem', marginBottom: '2rem', boxShadow: 'var(--shadow-subtle)' }}>
-                <div style={{ display: 'flex', gap: '0.75rem', marginBottom: '1rem' }}>
-                  <button
-                    onClick={() => setIsSubscribe(false)}
-                    style={{
-                      flex: 1,
-                      padding: '0.65rem 1rem',
-                      borderRadius: 'var(--radius-sm)',
-                      border: `1.5px solid ${!isSubscribe ? 'var(--primary-forest)' : 'var(--border-ultra-light)'}`,
-                      background: !isSubscribe ? 'var(--primary-forest-surface)' : '#ffffff',
-                      color: !isSubscribe ? 'var(--primary-forest)' : 'var(--text-dark)',
-                      fontWeight: 700,
-                      fontSize: '0.84rem',
-                    }}
-                  >
-                    One-Time Purchase (₹{selectedVariant.price})
-                  </button>
-
-                  <button
-                    onClick={() => setIsSubscribe(true)}
-                    style={{
-                      flex: 1,
-                      padding: '0.65rem 1rem',
-                      borderRadius: 'var(--radius-sm)',
-                      border: `1.5px solid ${isSubscribe ? 'var(--primary-forest)' : 'var(--border-ultra-light)'}`,
-                      background: isSubscribe ? 'var(--primary-forest-surface)' : '#ffffff',
-                      color: isSubscribe ? 'var(--primary-forest)' : 'var(--text-dark)',
-                      fontWeight: 700,
-                      fontSize: '0.84rem',
-                    }}
-                  >
-                    ⚡ Subscribe & Save 15% (₹{Math.round(selectedVariant.price * 0.85)})
-                  </button>
-                </div>
-
-                <div style={{ display: 'flex', alignItems: 'baseline', gap: '0.8rem' }}>
-                  <span style={{ fontSize: '2.5rem', fontWeight: 800, color: 'var(--primary-forest-dark)', fontFamily: 'Cormorant Garamond, serif' }}>
-                    ₹{price * qty}
-                  </span>
-                  <span style={{ fontSize: '1.1rem', color: 'var(--text-light)', textDecoration: 'line-through' }}>
-                    ₹{selectedVariant.originalPrice * qty}
-                  </span>
-                  <span style={{ fontSize: '0.8rem', color: 'var(--veg-green)', fontWeight: 800 }}>
-                    {isSubscribe ? 'Includes 15% Monthly Subscriber Discount' : 'Standard Fresh Dispatch'}
-                  </span>
-                </div>
-              </div>
-
-              {/* Quantity & Buy Button */}
-              <div style={{ display: 'flex', gap: '1rem', marginBottom: '2.5rem' }}>
-                <div className="qty-control" style={{ padding: '0.4rem 0.8rem' }}>
-                  <button className="qty-btn" onClick={() => setQty(Math.max(1, qty - 1))}>-</button>
-                  <span className="qty-num" style={{ fontSize: '1rem' }}>{qty}</span>
-                  <button className="qty-btn" onClick={() => setQty(qty + 1)}>+</button>
-                </div>
-
-                <button 
-                  className="btn-luxe-primary"
-                  style={{ flex: 1, padding: '1rem 2rem', fontSize: '0.95rem' }}
-                  onClick={handleAdd}
-                >
-                  <span>Add to Bag • ₹{price * qty}</span>
-                  <ArrowRight size={18} />
-                </button>
-              </div>
-
-              {/* Trust Specs Grid */}
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '1rem', background: '#ffffff', borderRadius: 'var(--radius-md)', padding: '1.25rem', border: '1px solid var(--border-ultra-light)' }}>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.84rem' }}>
+              <div className="responsive-2col" style={{ background: '#ffffff', borderRadius: '12px', padding: '16px', border: '1px solid var(--border-ultra-light)', gap: '12px' }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '13px' }}>
                   <Trees size={16} color="var(--wood-brown)" />
-                  <span><strong>Extraction:</strong> {product.extractionMethod}</span>
+                  <span><strong>Method:</strong> {product.extractionMethod}</span>
                 </div>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.84rem' }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '13px' }}>
                   <Flame size={16} color="var(--gold-accent)" />
-                  <span><strong>Smoke Point:</strong> {product.smokePoint.split(' ')[0]}</span>
+                  <span><strong>Best For:</strong> {product.smokePoint}</span>
                 </div>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.84rem' }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '13px' }}>
                   <MapPin size={16} color="var(--primary-forest)" />
                   <span><strong>Origin:</strong> {product.origin}</span>
                 </div>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.84rem' }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '13px' }}>
                   <ShieldCheck size={16} color="var(--veg-green)" />
-                  <span><strong>FSSAI Lic:</strong> 12423008000492</span>
+                  <span><strong>FSSAI:</strong> 12423008000492</span>
                 </div>
               </div>
             </div>
           </div>
 
-          {/* Label Nutrition Breakdown Table (Exact as on physical label) */}
-          <div style={{ background: '#ffffff', borderRadius: 'var(--radius-lg)', border: '1.5px solid var(--border-refined)', padding: '3rem', marginBottom: '4rem', boxShadow: 'var(--shadow-subtle)' }}>
-            <h3 style={{ fontSize: '1.8rem', color: 'var(--primary-forest-dark)', marginBottom: '0.5rem' }}>
-              Official Nutritional Information (Per 100ml)
-            </h3>
-            <p style={{ fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '1.5rem' }}>
-              Tested as per ICMR Guidelines. 100% pure, unrefined & free of synthetic additives. Serving size: 5ml (1 tsp).
+          <div style={{ background: '#ffffff', borderRadius: '16px', border: '1px solid var(--border-refined)', padding: '24px', boxShadow: 'var(--shadow-subtle)' }}>
+            <h2 style={{ fontSize: '1.5rem', color: 'var(--primary-forest-dark)', marginBottom: '6px' }}>
+              Nutritional Information (Per 100ml)
+            </h2>
+            <p style={{ fontSize: '13px', color: 'var(--text-muted)', marginBottom: '14px' }}>
+              100% pure, unrefined &amp; free of synthetic additives. Serving size: 5ml (1 tsp).
             </p>
 
-            <table className="nutrition-table" style={{ fontSize: '0.9rem' }}>
-              <thead>
-                <tr style={{ background: 'var(--bg-subtle)' }}>
-                  <th style={{ padding: '0.8rem 1rem' }}>Nutrient</th>
-                  <th style={{ padding: '0.8rem 1rem' }}>Quantity per 100ml</th>
-                  <th style={{ padding: '0.8rem 1rem' }}>Nutrient</th>
-                  <th style={{ padding: '0.8rem 1rem' }}>Quantity per 100ml</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td style={{ padding: '0.8rem 1rem' }}><strong>Energy</strong></td>
-                  <td style={{ padding: '0.8rem 1rem' }}>{product.nutrition.energyKcal} Kcal</td>
-                  <td style={{ padding: '0.8rem 1rem' }}><strong>Dietary Fibre</strong></td>
-                  <td style={{ padding: '0.8rem 1rem' }}>0.00 g</td>
-                </tr>
-                <tr>
-                  <td style={{ padding: '0.8rem 1rem' }}><strong>Protein</strong></td>
-                  <td style={{ padding: '0.8rem 1rem' }}>0.00 g</td>
-                  <td style={{ padding: '0.8rem 1rem' }}><strong>Added Sugars</strong></td>
-                  <td style={{ padding: '0.8rem 1rem' }}>0.00 g</td>
-                </tr>
-                <tr>
-                  <td style={{ padding: '0.8rem 1rem' }}><strong>Total Fat</strong></td>
-                  <td style={{ padding: '0.8rem 1rem' }}>{product.nutrition.totalFatG} g</td>
-                  <td style={{ padding: '0.8rem 1rem' }}><strong>Lauric Acid</strong></td>
-                  <td style={{ padding: '0.8rem 1rem' }}>{product.nutrition.lauricAcidPct ? `${product.nutrition.lauricAcidPct}%` : 'Natural'}</td>
-                </tr>
-                <tr>
-                  <td style={{ padding: '0.8rem 1rem' }}><strong>Saturated Fat</strong></td>
-                  <td style={{ padding: '0.8rem 1rem' }}>{product.nutrition.saturatedFatG} g</td>
-                  <td style={{ padding: '0.8rem 1rem' }}><strong>Trans Fat</strong></td>
-                  <td style={{ padding: '0.8rem 1rem' }}>0.00 g (Zero)</td>
-                </tr>
-                <tr>
-                  <td style={{ padding: '0.8rem 1rem' }}><strong>Unsaturated Fat</strong></td>
-                  <td style={{ padding: '0.8rem 1rem' }}>{product.nutrition.unsaturatedFatG} g</td>
-                  <td style={{ padding: '0.8rem 1rem' }}><strong>Cholesterol</strong></td>
-                  <td style={{ padding: '0.8rem 1rem' }}>0.00 g (Zero)</td>
-                </tr>
-              </tbody>
-            </table>
+            <div style={{ overflowX: 'auto' }}>
+              <table className="nutrition-table">
+                <thead>
+                  <tr>
+                    <th>Nutrient</th>
+                    <th>Per 100ml</th>
+                    <th>Nutrient</th>
+                    <th>Per 100ml</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Energy</strong></td>
+                    <td>{product.nutrition.energyKcal} kcal</td>
+                    <td><strong>Dietary Fibre</strong></td>
+                    <td>0.00 g</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Protein</strong></td>
+                    <td>0.00 g</td>
+                    <td><strong>Added Sugars</strong></td>
+                    <td>0.00 g</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Total Fat</strong></td>
+                    <td>{product.nutrition.totalFatG} g</td>
+                    <td><strong>Trans Fat</strong></td>
+                    <td>0.00 g</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Saturated Fat</strong></td>
+                    <td>{product.nutrition.saturatedFatG} g</td>
+                    <td><strong>Unsaturated Fat</strong></td>
+                    <td>{product.nutrition.unsaturatedFatG} g</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Cholesterol</strong></td>
+                    <td>0.00 g</td>
+                    <td><strong>Ingredients</strong></td>
+                    <td>{product.ingredients}</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
 
-            {/* Storage Advice */}
-            <div style={{ marginTop: '2rem', background: 'var(--bg-main)', padding: '1.25rem', borderRadius: 'var(--radius-md)', border: '1px solid var(--border-refined)' }}>
-              <strong style={{ color: 'var(--wood-brown)', fontSize: '0.9rem' }}>Storage Instructions:</strong>
-              <p style={{ fontSize: '0.88rem', color: 'var(--text-muted)', marginTop: '0.3rem' }}>
+            <div style={{ marginTop: '18px', background: 'var(--bg-main)', padding: '14px', borderRadius: '12px', border: '1px solid var(--border-ultra-light)' }}>
+              <strong style={{ color: 'var(--wood-brown)', fontSize: '13px' }}>Storage Tip:</strong>
+              <p style={{ fontSize: '13.5px', color: 'var(--text-muted)', marginTop: '4px', marginBottom: 0 }}>
                 {product.storageInstructions}
               </p>
             </div>
@@ -284,7 +262,6 @@ function ProductDetailContent({ product }: { product: Product }) {
       </main>
 
       <Footer />
-      <CartDrawer />
     </div>
   );
 }

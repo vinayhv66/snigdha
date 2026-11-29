@@ -1,118 +1,161 @@
-'use client';
-
-import React from 'react';
+import type { Metadata } from 'next';
 import Link from 'next/link';
-import { PRODUCTS } from '@/data/products';
 import { OIL_GUIDE_DATA } from '@/data/oilGuideData';
 import { JewelryHeader } from '@/components/JewelryHeader';
 import { Footer } from '@/components/Footer';
-import { CartDrawer } from '@/components/CartDrawer';
-import { Flame, Droplet, Sparkles, ShieldCheck, ArrowRight, Heart, UtensilsCrossed } from 'lucide-react';
+import { Flame, ArrowRight, MessageCircle } from 'lucide-react';
 
-
+export const metadata: Metadata = {
+  title: 'Indian Kitchen Cooking Oil Guide | Snigdha Pure Oils',
+  description:
+    'Compare wood-pressed Groundnut, Safflower, Yellow Mustard, Sesame, and Coconut oils by smoke point, cooking uses, and taste for everyday Indian meals.',
+  alternates: {
+    canonical: 'https://snigdhaoils.com/oil-guide',
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
 
 export default function OilGuidePage() {
+  const whatsappUrl =
+    'https://wa.me/919845012492?text=' +
+    encodeURIComponent('Hi Snigdha, can you help me pick the right wood-pressed oil for my kitchen?');
+
   return (
     <div className="snigdha-app">
       <JewelryHeader />
 
-      <main style={{ padding: '3.5rem 0 6rem', background: 'var(--bg-main)' }}>
-        <div className="container-luxe" style={{ maxWidth: '980px' }}>
-          {/* Header */}
-          <div style={{ textAlign: 'center', marginBottom: '3.5rem' }}>
-            <span className="luxe-tag" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem' }}>
-              <Flame size={14} color="var(--wood-brown)" />
-              <span>Karnataka Kitchen Oil Selector</span>
+      <main style={{ padding: '40px 0 64px', background: 'var(--bg-main)' }}>
+        <div className="container-luxe" style={{ maxWidth: '940px' }}>
+          <div style={{ textAlign: 'center', marginBottom: '32px' }}>
+            <span className="luxe-tag">
+              <Flame size={13} color="var(--wood-brown)" />
+              <span>Indian Kitchen Oil Guide</span>
             </span>
-            <h1 style={{ fontSize: '2.8rem', color: 'var(--primary-forest-dark)', marginTop: '0.5rem', marginBottom: '0.75rem' }}>
-              The Karnataka Kitchen Cooking Oil Guide
+            <h1
+              style={{
+                fontSize: 'clamp(1.9rem, 4.5vw, 2.7rem)',
+                color: 'var(--primary-forest-dark)',
+                marginTop: '12px',
+                marginBottom: '10px',
+                lineHeight: 1.15,
+              }}
+            >
+              Which Oil Fits Your Cooking?
             </h1>
-            <p style={{ color: 'var(--text-muted)', fontSize: '1rem', maxWidth: '680px', margin: '0 auto', lineHeight: '1.7' }}>
-              Every traditional Karnataka recipe—from crispy Maddur vade and akki rotti to daily huli oggarane—demands a specific thermal smoke point. Use this guide to select the right Mara Ghaana oil.
+            <p style={{ color: 'var(--text-muted)', fontSize: '15px', maxWidth: '620px', margin: '0 auto' }}>
+              From deep frying snacks and daily sabzi-roti to chutneys and hair care—pick the right wood-pressed oil in 30 seconds.
             </p>
           </div>
 
-          {/* Oil Cards */}
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '2rem', marginBottom: '4rem' }}>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '16px', marginBottom: '32px' }}>
             {OIL_GUIDE_DATA.map((oil, idx) => (
-              <div 
+              <div
                 key={idx}
+                className="responsive-guide-card"
                 style={{
                   background: '#ffffff',
-                  borderRadius: 'var(--radius-lg)',
-                  border: '1.5px solid var(--border-refined)',
-                  padding: '2.25rem',
+                  borderRadius: '16px',
+                  border: '1px solid var(--border-refined)',
+                  padding: '22px',
                   boxShadow: 'var(--shadow-subtle)',
-                  display: 'grid',
-                  gridTemplateColumns: '1.2fr 1fr',
-                  gap: '2.5rem',
-                  alignItems: 'center',
                 }}
               >
                 <div>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.5rem' }}>
-                    <span style={{ fontSize: '0.75rem', fontWeight: 800, background: 'var(--primary-emerald-surface)', color: 'var(--primary-emerald)', padding: '0.25rem 0.65rem', borderRadius: 'var(--radius-pill)', border: '1px solid var(--border-primary)' }}>
-                      Smoke Point: {oil.smokePoint}
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexWrap: 'wrap', marginBottom: '8px' }}>
+                    <span
+                      style={{
+                        fontSize: '11.5px',
+                        fontWeight: 700,
+                        background: 'var(--primary-emerald-surface)',
+                        color: 'var(--primary-emerald)',
+                        padding: '3px 10px',
+                        borderRadius: '6px',
+                      }}
+                    >
+                      {oil.smokePoint}
                     </span>
-                    <span style={{ fontSize: '0.75rem', fontWeight: 700, color: 'var(--veg-green)' }}>
+                    <span style={{ fontSize: '12px', fontWeight: 700, color: 'var(--veg-green)' }}>
                       ✓ {oil.stability}
                     </span>
                   </div>
 
-                  <h3 style={{ fontSize: '1.5rem', color: 'var(--primary-forest-dark)', marginBottom: '0.4rem' }}>
+                  <h2 style={{ fontSize: '1.45rem', color: 'var(--primary-forest-dark)', marginBottom: '6px' }}>
                     {oil.name}
-                  </h3>
+                  </h2>
 
-                  <p style={{ fontSize: '0.9rem', color: 'var(--text-muted)', marginBottom: '1rem' }}>
-                    <strong>Ideal Cooking Uses:</strong> {oil.bestFor}
+                  <p style={{ fontSize: '14px', color: 'var(--text-muted)', marginBottom: '10px' }}>
+                    <strong>Best for:</strong> {oil.bestFor}
                   </p>
 
-                  <div style={{ fontSize: '0.84rem', color: 'var(--wood-brown-dark)', background: 'var(--bg-main)', padding: '0.75rem 1rem', borderRadius: 'var(--radius-sm)', border: '1px solid var(--border-ultra-light)' }}>
-                    <strong>Aroma & Taste:</strong> {oil.tasteProfile}
+                  <div
+                    style={{
+                      fontSize: '13px',
+                      color: 'var(--wood-brown-dark)',
+                      background: 'var(--bg-main)',
+                      padding: '10px 12px',
+                      borderRadius: '8px',
+                    }}
+                  >
+                    <strong>Taste &amp; Aroma:</strong> {oil.tasteProfile}
                   </div>
                 </div>
 
-                <div style={{ borderLeft: '1px solid var(--border-ultra-light)', paddingLeft: '2rem', display: 'flex', flexDirection: 'column', justifyContent: 'space-between', height: '100%' }}>
+                <div className="responsive-guide-divider" style={{ display: 'flex', flexDirection: 'column', justifyContent: 'space-between', gap: '14px' }}>
                   <div>
-                    <div style={{ fontSize: '0.76rem', color: 'var(--text-light)', fontWeight: 800, textTransform: 'uppercase', marginBottom: '0.35rem' }}>
-                      Key Health Bio-Actives
+                    <div style={{ fontSize: '11.5px', color: 'var(--text-light)', fontWeight: 700, textTransform: 'uppercase', marginBottom: '4px' }}>
+                      Nutrition Highlight
                     </div>
-                    <p style={{ fontSize: '0.88rem', color: 'var(--primary-forest-dark)', fontWeight: 600, lineHeight: '1.6', marginBottom: '1.5rem' }}>
+                    <p style={{ fontSize: '14px', color: 'var(--primary-forest-dark)', fontWeight: 600, margin: 0 }}>
                       {oil.nutritionHighlight}
                     </p>
                   </div>
 
-                  <Link 
-                    href={`/products/${oil.slug}`} 
+                  <Link
+                    href={`/products/${oil.slug}`}
                     className="btn-luxe-primary"
-                    style={{ padding: '0.75rem 1.4rem', fontSize: '0.84rem', display: 'inline-flex', width: 'fit-content' }}
+                    style={{ padding: '10px 18px', fontSize: '13px', width: 'fit-content' }}
                   >
-                    <span>View Sizes & Buy</span>
-                    <ArrowRight size={16} />
+                    <span>View Sizes &amp; Price</span>
+                    <ArrowRight size={15} />
                   </Link>
                 </div>
               </div>
             ))}
           </div>
 
-          {/* Quick FAQ / Summary CTA */}
-          <div style={{ textAlign: 'center', background: '#ffffff', borderRadius: 'var(--radius-lg)', border: '1.5px solid var(--border-refined)', padding: '2.5rem' }}>
-            <h3 style={{ fontSize: '1.8rem', color: 'var(--primary-forest-dark)', marginBottom: '0.5rem' }}>
-              Want a Personalized Recommendation?
-            </h3>
-            <p style={{ color: 'var(--text-muted)', fontSize: '0.92rem', marginBottom: '1.5rem' }}>
-              Take our 45-second interactive kitchen diagnostic to match your family’s exact cooking routine.
+          <div
+            style={{
+              textAlign: 'center',
+              background: '#ffffff',
+              borderRadius: '16px',
+              border: '1px solid var(--border-refined)',
+              padding: '28px 20px',
+            }}
+          >
+            <h2 style={{ fontSize: '1.6rem', color: 'var(--primary-forest-dark)', marginBottom: '6px' }}>
+              Need Help Choosing?
+            </h2>
+            <p style={{ color: 'var(--text-muted)', fontSize: '14px', marginBottom: '16px' }}>
+              Ask us directly on WhatsApp and we&apos;ll help you pick the right oil for your daily cooking.
             </p>
-            <Link href="/#oil-consultation" className="btn-wood" style={{ padding: '0.9rem 2rem' }}>
-              <span>Start 45-Sec Kitchen Assessment</span>
-              <Sparkles size={16} />
-            </Link>
+            <a
+              href={whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-wood"
+              style={{ padding: '12px 22px', fontSize: '14px' }}
+            >
+              <MessageCircle size={16} />
+              <span>Ask on WhatsApp</span>
+            </a>
           </div>
         </div>
       </main>
 
       <Footer />
-      <CartDrawer />
     </div>
   );
 }

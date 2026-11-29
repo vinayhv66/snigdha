@@ -83,9 +83,9 @@ export const PRODUCTS: Product[] = [
     ingredients: '100% Pure Sun-Dried Coconuts',
     storageInstructions: 'Keep in a cool dry place. Pure coconut oil naturally turns white in cold weather—proof of 100% purity.',
     healthBenefits: [
-      'Boosts natural immunity and energy',
-      'Easy to digest with zero heavy feeling',
-      'Safe and gentle for hair and baby skin'
+      'Clean, natural source of everyday dietary energy',
+      'Light texture suitable for daily Indian cooking',
+      'Gentle and pure for hair care and traditional massage'
     ],
     culinaryUses: [
       'Daily oggarane, chutney, neer dose, and saaru',
@@ -128,9 +128,9 @@ export const PRODUCTS: Product[] = [
     ingredients: '100% Selected Organic Groundnuts (Shenga)',
     storageInstructions: 'Store in a cool pantry away from heat.',
     healthBenefits: [
-      'Good for heart and healthy cholesterol',
+      'Rich in natural monounsaturated plant fats',
       'Zero chemicals and zero artificial smell',
-      'Uses 25% less oil while cooking'
+      'High smoke point ideal for crisp everyday frying'
     ],
     culinaryUses: [
       'Crispy bajjis, Maddur vade, and dosas',
@@ -173,9 +173,9 @@ export const PRODUCTS: Product[] = [
     ingredients: '95% Pure Sesame Seeds (Ellu), 5% Palm Jaggery (Taati Bella)',
     storageInstructions: 'Store in an airtight bottle. Stays naturally fresh for 18 months.',
     healthBenefits: [
-      'Strengthens bones and joint lubrication',
-      'Naturally regulates blood pressure',
-      'Traditional oil for full body oil massage'
+      'Rich natural sesame aroma balanced with organic palm jaggery',
+      'Naturally rich in plant antioxidants',
+      'Traditional oil for cooking and body oil massage'
     ],
     culinaryUses: [
       'Mixing with chutney pudi for idli and dose',
@@ -262,9 +262,9 @@ export const PRODUCTS: Product[] = [
     ingredients: '100% Pure Safflower (Kusube) Seeds',
     storageInstructions: 'Store in cool ambient conditions.',
     healthBenefits: [
-      'High in natural Vitamin E for heart care',
-      'Zero greasy residue after meals',
-      'Helps maintain healthy cholesterol'
+      'High in natural Vitamin E',
+      'Light, non-greasy texture for everyday meals',
+      'Mild neutral taste that pairs well with rotis and vegetables'
     ],
     culinaryUses: [
       'Daily palya, jolada rotti, akki rotti, and chapatis',
@@ -277,10 +277,10 @@ export const PRODUCTS: Product[] = [
     name: 'Karnataka Harvest Trio (3 x 1L Combo)',
     subtitle: 'Coconut (1L) + Groundnut (1L) + Sesame (1L)',
     kannadaName: 'ಕರ್ನಾಟಕ ಹಾರ್ವೆಸ್ಟ್ ಟ್ರಿಯೋ (Harvest Trio)',
-    badge: 'Save 22%',
+    badge: 'Family Pack',
     badgeType: 'green',
     category: 'bundles',
-    tagline: 'Complete pure oil pack for your home kitchen (Save 22%)',
+    tagline: 'Complete pure oil pack for your home kitchen',
     shortDesc: 'Get our 3 most popular pure oils together in 1L glass bottles. Total healthy upgrade for your home kitchen.',
     longDesc: 'Includes 1L Coconut Oil (for morning oggarane & hair care), 1L Groundnut Oil (for daily cooking & snacks), and 1L Sesame Oil (for chutney pudi & health).',
     variants: [

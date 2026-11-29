@@ -1,6 +1,6 @@
 'use client';
 
-import React, { createContext, useContext, useState, useEffect } from 'react';
+import React, { createContext, useContext, useState, useEffect, useRef } from 'react';
 import { Product, ProductVariant } from '@/data/products';
 
 export interface CartItem {
@@ -35,21 +35,28 @@ export const CartProvider: React.FC<{ children: React.ReactNode }> = ({ children
   const [isOpen, setIsOpen] = useState(false);
   const [couponCode, setCouponCode] = useState('');
   const [discountPct, setDiscountPct] = useState(0);
+  const hydratedRef = useRef(false);
 
-  // Load from local storage
+  // Load from local storage after mount to avoid SSR hydration mismatch
   useEffect(() => {
-    try {
-      const saved = localStorage.getItem('snigdha_cart');
-      if (saved) {
-        setItems(JSON.parse(saved));
+    const timer = window.setTimeout(() => {
+      try {
+        const saved = localStorage.getItem('snigdha_cart');
+        if (saved) {
+          setItems(JSON.parse(saved));
+        }
+      } catch (e) {
+        console.error(e);
+      } finally {
+        hydratedRef.current = true;
       }
-    } catch (e) {
-      console.error(e);
-    }
+    }, 0);
+    return () => window.clearTimeout(timer);
   }, []);
 
-  // Save to local storage
+  // Save to local storage after initial hydration
   useEffect(() => {
+    if (!hydratedRef.current) return;
     try {
       localStorage.setItem('snigdha_cart', JSON.stringify(items));
     } catch (e) {
@@ -102,17 +109,17 @@ export const CartProvider: React.FC<{ children: React.ReactNode }> = ({ children
 
   const applyCoupon = (code: string) => {
     const clean = code.trim().toUpperCase();
-    if (clean === 'PURE100' || clean === 'FIRST10') {
+    if (clean === 'PURE100' || clean === 'FIRST10' || clean === 'PUREWOOD') {
       setCouponCode(clean);
       setDiscountPct(10);
-      return { success: true, message: '🎉 Coupon Applied! You get 10% Extra OFF!' };
+      return { success: true, message: 'Coupon applied! You get 10% extra off.' };
     }
     if (clean === 'SNIGDHA15') {
       setCouponCode(clean);
       setDiscountPct(15);
-      return { success: true, message: '🌿 Festive Harvest Offer! 15% OFF applied!' };
+      return { success: true, message: '15% off applied to your order.' };
     }
-    return { success: false, message: 'Invalid coupon code. Try PURE100 or FIRST10' };
+    return { success: false, message: 'Invalid code. Try PURE100 or FIRST10.' };
   };
 
   const subtotal = items.reduce((sum, item) => sum + item.variant.price * item.quantity, 0);

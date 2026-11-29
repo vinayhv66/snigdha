@@ -1,174 +1,188 @@
 'use client';
 
-import React, { useState } from 'react';
+import React from 'react';
 import Image from 'next/image';
-import { ShieldCheck, Zap, ArrowRight, Truck } from 'lucide-react';
-import { WoodenMillIcon } from '@/components/ui/StitchIcons';
-import { DirectOrderModal } from '@/components/DirectOrderModal';
+import Link from 'next/link';
+import { MessageCircle, ArrowRight } from 'lucide-react';
 
 export const LuxeProductHero: React.FC = () => {
-  const [directOrderOpen, setDirectOrderOpen] = useState(false);
+  const whatsappUrl =
+    'https://wa.me/919845012492?text=' +
+    encodeURIComponent('Hi Snigdha, I would like to order wood-pressed cooking oils.');
 
   return (
-    <>
-      <section
-        id="showcase"
-        aria-label="Hero Showcase"
-        style={{
-          padding: '0 0 32px',
-          width: '100%',
-          position: 'relative',
-          marginTop: '-72px', /* Natural offset behind navbar */
-          overflowX: 'clip',
-        }}
-      >
-        {/* ── 100% Full-Width Edge-to-Edge Landscape Stage (No side cutoffs) with Skeleton Shimmer ── */}
-        <div
-          className="snigdha-skeleton"
-          style={{
-            position: 'relative',
-            width: '100vw',
-            left: '50%',
-            transform: 'translateX(-50%)',
-            height: 'clamp(360px, 50vw, 560px)',
-            overflow: 'hidden',
-            maskImage: 'linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,1) 45%, rgba(0,0,0,0.5) 75%, rgba(0,0,0,0) 98%)',
-            WebkitMaskImage: 'linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,1) 45%, rgba(0,0,0,0.5) 75%, rgba(0,0,0,0) 98%)',
-            pointerEvents: 'none',
-          }}
-        >
-          <Image
-            src="/assets/images/snigdha_landscape_hero.jpg"
-            alt="Snigdha Pure Wood-Pressed Coconut Oil landscape studio stage with traditional wooden mill, split coconuts, and copper vessel"
-            fill
-            style={{
-              objectFit: 'cover',
-              objectPosition: 'center 40%',
-            }}
-            priority
-            quality={92}
-            sizes="100vw"
-          />
-        </div>
-
-        {/* ── Hero Typography & 1-Click Direct Order Action ── */}
-        <div style={{
-          maxWidth: '720px',
-          margin: '-120px auto 0',
-          padding: '20px 24px 16px',
-          textAlign: 'center',
-          position: 'relative',
-          zIndex: 2,
-        }}>
-          {/* Main Headline */}
-          <h1 style={{
-            fontFamily: "var(--font-cormorant), 'Cormorant Garamond', Georgia, serif",
-            fontSize: 'clamp(3rem, 6vw, 4.8rem)',
-            fontWeight: 700,
-            lineHeight: 1.15,
-            color: '#7a4f2d',
-            margin: '0 auto 6px',
-            letterSpacing: '-0.01em',
-            fontStyle: 'italic',
-          }}>
-            Pure Wood-Pressed<br />
-            Healthy Cooking Oils
-          </h1>
-
-          {/* Location Matching Label */}
-          <div style={{
-            fontSize: '13px',
-            fontWeight: 500,
-            color: '#108448',
-            fontFamily: "var(--font-montserrat), 'Montserrat', sans-serif",
-            marginBottom: '6px',
-            letterSpacing: '0.2em',
-            textTransform: 'uppercase',
-          }}>
-            BY THE FARMERS OF WESTERN GHAT
-          </div>
-
-          {/* 100% PURE & FRESH Solid Green Pill */}
-          <div style={{ marginBottom: '10px' }}>
-            <span style={{
-              display: 'inline-block',
-              background: '#244d36',
-              color: '#ffffff',
-              padding: '4px 14px',
-              borderRadius: '9999px',
-              fontSize: '10.5px',
-              fontWeight: 800,
-              letterSpacing: '0.08em',
-              textTransform: 'uppercase',
-              boxShadow: '0 2px 10px rgba(36, 77, 54, 0.2)',
-            }}>
-              100% PURE &amp; FRESH
-            </span>
-          </div>
-
-          {/* ── Direct 1-Click Order Button ── */}
-          <div style={{ maxWidth: '360px', margin: '0 auto 16px' }}>
-            <button
-              onClick={() => setDirectOrderOpen(true)}
+    <section
+      id="showcase"
+      aria-label="Snigdha Wood-Pressed Oils"
+      style={{
+        padding: 'clamp(36px, 5vw, 60px) 0',
+        background: '#ffffff',
+        borderBottom: '1px solid #dce4de',
+      }}
+    >
+      <div className="container-luxe">
+        <div className="hero-grid">
+          <div className="hero-copy">
+            <div
               style={{
-                width: '100%',
-                background: '#244d36',
-                color: '#ffffff',
-                padding: '13px 20px',
-                borderRadius: '9999px',
-                fontWeight: 800,
-                fontSize: '13.5px',
-                letterSpacing: '0.04em',
+                display: 'inline-block',
+                fontSize: '12px',
+                fontWeight: 700,
+                letterSpacing: '0.06em',
                 textTransform: 'uppercase',
-                boxShadow: '0 6px 20px rgba(36, 77, 54, 0.35)',
-                border: 'none',
-                cursor: 'pointer',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                gap: '8px',
-                transition: 'transform 0.15s ease',
+                color: '#92400e',
+                background: '#fef3c7',
+                padding: '5px 12px',
+                borderRadius: '6px',
+                marginBottom: '16px',
               }}
             >
-              <Zap size={16} fill="#ffffff" />
-              <span>DIRECT ORDER NOW — ₹649</span>
-              <ArrowRight size={16} />
-            </button>
-            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px', marginTop: '6px', fontSize: '11px', color: '#536158', fontWeight: 600 }}>
-              <Truck size={12} color="#108448" />
-              <span>Free Express Delivery • COD &amp; UPI Available</span>
+              Wood-Pressed in Karnataka • Small Batches
+            </div>
+
+            <h1
+              style={{
+                fontFamily: "var(--font-display), 'Plus Jakarta Sans', sans-serif",
+                fontSize: 'clamp(2rem, 4.2vw, 3.1rem)',
+                fontWeight: 800,
+                lineHeight: 1.12,
+                color: '#111827',
+                marginBottom: '16px',
+                letterSpacing: '-0.025em',
+              }}
+            >
+              Pure Wood-Pressed Oils for Everyday Indian Cooking
+            </h1>
+
+            <p
+              style={{
+                fontSize: '16px',
+                color: '#374151',
+                lineHeight: 1.65,
+                marginBottom: '26px',
+                maxWidth: '470px',
+              }}
+            >
+              Pressed slowly below 38°C in traditional wooden mills with zero refining or hexane chemicals. Packed fresh in glass bottles—order directly on WhatsApp.
+            </p>
+
+            <div className="hero-cta-row">
+              <a
+                href={whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-luxe-primary"
+                style={{
+                  padding: '13px 24px',
+                  fontSize: '14.5px',
+                }}
+              >
+                <MessageCircle size={17} />
+                <span>Order on WhatsApp</span>
+              </a>
+
+              <Link
+                href="#collection"
+                style={{
+                  background: '#ffffff',
+                  color: '#111827',
+                  padding: '13px 22px',
+                  borderRadius: '8px',
+                  fontWeight: 600,
+                  fontSize: '14.5px',
+                  border: '1.5px solid #cbd5ce',
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  gap: '6px',
+                }}
+              >
+                <span>Explore Our Oils</span>
+                <ArrowRight size={15} />
+              </Link>
+            </div>
+
+            <div className="hero-meta-strip">
+              <span>100% Unrefined</span>
+              <span className="hero-dot">•</span>
+              <span>Glass Bottles Only</span>
+              <span className="hero-dot">•</span>
+              <span>Tiptur &amp; Chamarajanagar</span>
             </div>
           </div>
 
-          {/* Two Trust Proof Items Inline */}
-          <div style={{
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-            gap: 'clamp(12px, 3vw, 24px)',
-            flexWrap: 'wrap',
-            fontSize: '12.5px',
-            fontWeight: 600,
-            color: '#121e17',
-          }}>
-            <div style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}>
-              <ShieldCheck size={16} color="#108448" />
-              <span>100% Pure Karnataka Harvest</span>
-            </div>
-
-            <div style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}>
-              <WoodenMillIcon size={16} color="#7a4f2d" />
-              <span>Freshly pressed in wooden mills</span>
-            </div>
+          <div className="hero-media-card">
+            <Image
+              src="/assets/images/snigdha_landscape_hero.jpg"
+              alt="Snigdha pure wood-pressed oils with wooden mill and fresh coconuts"
+              fill
+              style={{
+                objectFit: 'cover',
+                objectPosition: 'center',
+              }}
+              priority
+              quality={92}
+              sizes="(max-width: 767px) 100vw, 540px"
+            />
           </div>
         </div>
-      </section>
+      </div>
 
-      {/* Direct 1-Click Order Modal */}
-      <DirectOrderModal
-        isOpen={directOrderOpen}
-        onClose={() => setDirectOrderOpen(false)}
-      />
-    </>
+      <style>{`
+        .hero-grid {
+          display: grid;
+          grid-template-columns: 1fr;
+          gap: 30px;
+          align-items: center;
+        }
+        .hero-copy {
+          text-align: left;
+        }
+        .hero-cta-row {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 12px;
+          margin-bottom: 24px;
+        }
+        .hero-meta-strip {
+          display: flex;
+          flex-wrap: wrap;
+          align-items: center;
+          gap: 8px 12px;
+          padding-top: 16px;
+          border-top: 1px solid #e5ebe7;
+          font-size: 13px;
+          font-weight: 600;
+          color: #374151;
+        }
+        .hero-dot {
+          color: #b45309;
+        }
+        .hero-media-card {
+          position: relative;
+          width: 100%;
+          height: 260px;
+          border-radius: 14px;
+          overflow: hidden;
+          background: #eef3ef;
+          border: 1px solid #dce4de;
+          box-shadow: 0 12px 30px rgba(17, 24, 39, 0.08);
+        }
+        @media (max-width: 480px) {
+          .hero-cta-row > a {
+            flex: 1 1 100%;
+          }
+        }
+        @media (min-width: 768px) {
+          .hero-grid {
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+          }
+          .hero-media-card {
+            height: 400px;
+          }
+        }
+      `}</style>
+    </section>
   );
 };

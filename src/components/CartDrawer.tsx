@@ -4,7 +4,7 @@ import React, { useState } from 'react';
 import Image from 'next/image';
 import { useCart } from '@/context/CartContext';
 import confetti from 'canvas-confetti';
-import { ShoppingBag, X, Plus, Minus, Trash2, CheckCircle2, ArrowRight, ShieldCheck, Truck, Sparkles } from 'lucide-react';
+import { ShoppingBag, X, Plus, Minus, CheckCircle2, ArrowRight, Truck } from 'lucide-react';
 
 export const CartDrawer: React.FC = () => {
   const {
@@ -108,19 +108,19 @@ export const CartDrawer: React.FC = () => {
             background: '#f8f5ee',
           }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-              <ShoppingBag size={18} color="#244d36" />
+              <ShoppingBag size={18} color="#1a3628" />
               <span style={{
-                fontFamily: "'Cormorant Garamond', Georgia, serif",
-                fontSize: '1.25rem',
-                fontWeight: 700,
-                color: '#121e17',
+                fontFamily: "var(--font-cormorant), 'Cormorant Garamond', Georgia, serif",
+                fontSize: '1.3rem',
+                fontWeight: 600,
+                color: '#112119',
               }}>
                 Your Bag
               </span>
               <span style={{
                 fontSize: '11px',
-                fontWeight: 800,
-                background: '#244d36',
+                fontWeight: 700,
+                background: '#1a3628',
                 color: '#ffffff',
                 padding: '2px 8px',
                 borderRadius: '9999px',
@@ -267,27 +267,27 @@ export const CartDrawer: React.FC = () => {
             <form onSubmit={handleApplyCoupon} style={{ display: 'flex', gap: '6px', marginBottom: '12px' }}>
               <input
                 type="text"
-                placeholder="Promo Code (e.g. PUREWOOD)"
+                placeholder="Promo Code (try PURE100)"
                 value={inputCoupon}
                 onChange={(e) => setInputCoupon(e.target.value)}
                 style={{
                   flex: 1,
-                  padding: '7px 12px',
+                  padding: '8px 12px',
                   borderRadius: '9999px',
                   border: '1px solid #d8cfbf',
-                  fontSize: '11.5px',
+                  fontSize: '12.5px',
                   outline: 'none',
                 }}
               />
               <button
                 type="submit"
                 style={{
-                  background: '#244d36',
+                  background: '#1f4730',
                   color: '#ffffff',
-                  padding: '7px 14px',
+                  padding: '8px 14px',
                   borderRadius: '9999px',
-                  fontSize: '11px',
-                  fontWeight: 800,
+                  fontSize: '12px',
+                  fontWeight: 700,
                 }}
               >
                 Apply
@@ -328,22 +328,20 @@ export const CartDrawer: React.FC = () => {
               onClick={() => setCheckoutModalOpen(true)}
               style={{
                 width: '100%',
-                background: '#244d36',
+                background: '#1a3628',
                 color: '#ffffff',
                 padding: '13px',
-                borderRadius: '9999px',
-                fontSize: '12.5px',
-                fontWeight: 800,
-                letterSpacing: '0.06em',
-                textTransform: 'uppercase',
+                borderRadius: '8px',
+                fontSize: '13px',
+                fontWeight: 600,
+                letterSpacing: '0.02em',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
                 gap: '8px',
-                boxShadow: '0 4px 16px rgba(36, 77, 54, 0.25)',
               }}
             >
-              <span>Proceed to Express Checkout</span>
+              <span>Proceed to Checkout</span>
               <ArrowRight size={15} />
             </button>
           </div>
@@ -367,13 +365,17 @@ export const CartDrawer: React.FC = () => {
             borderRadius: '20px',
             maxWidth: '440px',
             width: '100%',
+            maxHeight: '90vh',
+            overflowY: 'auto',
             padding: '24px',
             boxShadow: '0 12px 40px rgba(0,0,0,0.3)',
             position: 'relative',
           }}>
             <button
+              type="button"
+              aria-label="Close checkout"
               onClick={() => { setCheckoutModalOpen(false); setOrderComplete(false); }}
-              style={{ position: 'absolute', top: '16px', right: '16px', color: '#121e17' }}
+              style={{ position: 'absolute', top: '16px', right: '16px', color: '#142019' }}
             >
               <X size={20} />
             </button>
@@ -383,24 +385,25 @@ export const CartDrawer: React.FC = () => {
                 <div style={{ width: '56px', height: '56px', borderRadius: '50%', background: '#eaf5ee', color: '#108448', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 12px' }}>
                   <CheckCircle2 size={32} />
                 </div>
-                <h3 style={{ fontSize: '1.4rem', color: '#121e17', marginBottom: '6px' }}>Order Confirmed!</h3>
-                <p style={{ fontSize: '13px', color: '#536158', marginBottom: '16px' }}>
-                  Thank you, <strong>{customerName || 'Valued Patron'}</strong>! Your wood-pressed oils are being freshly packed in Tiptur and will dispatch within 24h.
+                <h3 style={{ fontSize: '1.4rem', color: '#13281c', marginBottom: '6px' }}>Order Confirmed!</h3>
+                <p style={{ fontSize: '13.5px', color: '#526058', marginBottom: '16px' }}>
+                  Thank you, <strong>{customerName || 'there'}</strong>! Your wood-pressed oils are being packed fresh in Tiptur and will dispatch within 24 hours.
                 </p>
-                <div style={{ background: '#f8f5ee', padding: '10px', borderRadius: '10px', fontSize: '12px', color: '#121e17', fontWeight: 700, marginBottom: '16px' }}>
-                  Total Paid: ₹{total} (Cash on Delivery / UPI on Delivery)
+                <div style={{ background: '#faf8f4', padding: '10px', borderRadius: '10px', fontSize: '12.5px', color: '#142019', fontWeight: 700, marginBottom: '16px' }}>
+                  Total: ₹{total} (UPI / Cash on Delivery)
                 </div>
                 <button
+                  type="button"
                   onClick={() => { setCheckoutModalOpen(false); closeCart(); }}
-                  style={{ background: '#244d36', color: '#ffffff', padding: '10px 24px', borderRadius: '9999px', fontWeight: 800, fontSize: '12px' }}
+                  style={{ background: '#1f4730', color: '#ffffff', padding: '11px 24px', borderRadius: '9999px', fontWeight: 700, fontSize: '13px' }}
                 >
                   Continue Shopping
                 </button>
               </div>
             ) : (
               <form onSubmit={handleCheckoutSubmit}>
-                <h3 style={{ fontSize: '1.3rem', color: '#121e17', marginBottom: '4px' }}>Fast Express Delivery</h3>
-                <p style={{ fontSize: '12px', color: '#536158', marginBottom: '16px' }}>Enter delivery details for 1-2 day delivery across Karnataka.</p>
+                <h3 style={{ fontSize: '1.35rem', color: '#13281c', marginBottom: '4px' }}>Fast Express Delivery</h3>
+                <p style={{ fontSize: '12.5px', color: '#526058', marginBottom: '16px' }}>1–3 day delivery across Karnataka &amp; major cities.</p>
 
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', marginBottom: '16px' }}>
                   <input
@@ -409,36 +412,36 @@ export const CartDrawer: React.FC = () => {
                     placeholder="Full Name"
                     value={customerName}
                     onChange={(e) => setCustomerName(e.target.value)}
-                    style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid #d8cfbf', fontSize: '13px', outline: 'none' }}
+                    style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid #d8cfbf', fontSize: '13.5px', outline: 'none' }}
                   />
                   <input
                     type="tel"
                     required
-                    placeholder="Phone Number (for WhatsApp delivery updates)"
+                    placeholder="10-Digit Mobile Number (for WhatsApp tracking)"
                     value={customerPhone}
                     onChange={(e) => setCustomerPhone(e.target.value)}
-                    style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid #d8cfbf', fontSize: '13px', outline: 'none' }}
+                    style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid #d8cfbf', fontSize: '13.5px', outline: 'none' }}
                   />
                   <input
                     type="text"
                     required
-                    placeholder="Delivery Street Address"
+                    placeholder="House / Flat, Street & Area"
                     value={customerAddress}
                     onChange={(e) => setCustomerAddress(e.target.value)}
-                    style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid #d8cfbf', fontSize: '13px', outline: 'none' }}
+                    style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid #d8cfbf', fontSize: '13.5px', outline: 'none' }}
                   />
                   <input
                     type="text"
                     required
-                    placeholder="Karnataka PIN Code (e.g. 560001)"
+                    placeholder="PIN Code (e.g. 560001)"
                     value={customerPincode}
                     onChange={(e) => setCustomerPincode(e.target.value)}
-                    style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid #d8cfbf', fontSize: '13px', outline: 'none' }}
+                    style={{ width: '100%', padding: '10px 14px', borderRadius: '10px', border: '1px solid #d8cfbf', fontSize: '13.5px', outline: 'none' }}
                   />
                 </div>
 
-                <div style={{ background: '#f8f5ee', padding: '10px 14px', borderRadius: '10px', display: 'flex', justifyContent: 'space-between', fontSize: '13px', fontWeight: 800, marginBottom: '16px' }}>
-                  <span>Total Amount:</span>
+                <div style={{ background: '#faf8f4', padding: '10px 14px', borderRadius: '10px', display: 'flex', justifyContent: 'space-between', fontSize: '13.5px', fontWeight: 800, marginBottom: '16px' }}>
+                  <span>Total Payable:</span>
                   <span>₹{total}</span>
                 </div>
 
@@ -446,18 +449,16 @@ export const CartDrawer: React.FC = () => {
                   type="submit"
                   style={{
                     width: '100%',
-                    background: '#244d36',
+                    background: '#1f4730',
                     color: '#ffffff',
-                    padding: '12px',
+                    padding: '13px',
                     borderRadius: '9999px',
-                    fontSize: '12.5px',
-                    fontWeight: 800,
-                    letterSpacing: '0.05em',
-                    textTransform: 'uppercase',
-                    boxShadow: '0 4px 16px rgba(36, 77, 54, 0.25)',
+                    fontSize: '13px',
+                    fontWeight: 700,
+                    boxShadow: '0 4px 16px rgba(31, 71, 48, 0.25)',
                   }}
                 >
-                  Place Order • Pay on Delivery
+                  Confirm Order • Pay via UPI or COD
                 </button>
               </form>
             )}

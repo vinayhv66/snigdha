@@ -1,90 +1,122 @@
-'use client';
-
-import React from 'react';
-import Image from 'next/image';
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { JewelryHeader } from '@/components/JewelryHeader';
 import { Footer } from '@/components/Footer';
-import { CartDrawer } from '@/components/CartDrawer';
-import { Trees, ShieldCheck, Heart, Sparkles, MapPin, Award, ArrowRight } from 'lucide-react';
+import { Trees, Heart, MapPin, ArrowRight } from 'lucide-react';
+
+export const metadata: Metadata = {
+  title: 'Our Story & Partner Karnataka Farmers | Snigdha Pure Oils',
+  description:
+    'Learn how Snigdha partners with 34 farming families across Tiptur, Chamarajanagar, and Chitradurga to craft pure Mara Ghaana wood-pressed cooking oils.',
+  alternates: {
+    canonical: 'https://snigdhaoils.com/our-story',
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
 
 export default function OurStoryPage() {
   return (
     <div className="snigdha-app">
       <JewelryHeader />
 
-      <main style={{ padding: '3.5rem 0 6rem', background: 'var(--bg-main)' }}>
-        <div className="container-luxe" style={{ maxWidth: '960px' }}>
-          {/* Header */}
-          <div style={{ textAlign: 'center', marginBottom: '4rem' }}>
-            <span className="luxe-tag" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem' }}>
-              <Heart size={14} color="var(--wood-brown)" />
-              <span>Karnataka Roots & Farmer Mission</span>
+      <main style={{ padding: '40px 0 64px', background: 'var(--bg-main)' }}>
+        <div className="container-luxe" style={{ maxWidth: '900px' }}>
+          <div style={{ textAlign: 'center', marginBottom: '36px' }}>
+            <span className="luxe-tag">
+              <Heart size={13} color="var(--wood-brown)" />
+              <span>Karnataka Farmers &amp; Craft</span>
             </span>
-            <h1 style={{ fontSize: '3.2rem', color: 'var(--primary-forest-dark)', marginTop: '0.5rem', marginBottom: '1rem' }}>
-              Preserving Traditional Mara Ghaana <br />
-              <span style={{ fontStyle: 'italic', fontWeight: 400, color: 'var(--wood-brown)' }}>With Karnataka Western Ghats Farmers.</span>
+            <h1
+              style={{
+                fontSize: 'clamp(2rem, 4.5vw, 3rem)',
+                color: 'var(--primary-forest-dark)',
+                marginTop: '12px',
+                marginBottom: '12px',
+                lineHeight: 1.15,
+              }}
+            >
+              Real Cooking Oil, Straight From Karnataka Farms
             </h1>
-            <p style={{ color: 'var(--text-muted)', fontSize: '1.05rem', lineHeight: '1.8' }}>
-              Snigdha was founded on a pure mission: the cooking oil in our mother’s kitchen should never be a petrochemical byproduct of high-heat factory expellers and hexane solvents.
+            <p style={{ color: 'var(--text-muted)', fontSize: '15.5px', maxWidth: '640px', margin: '0 auto' }}>
+              We started Snigdha with one straightforward goal: replace heavily refined, hexane-extracted supermarket oils with fresh, honest wood-pressed oils made by local farming families.
             </p>
           </div>
 
-          {/* Story Section 1: The Western Ghats Biosphere */}
-          <div style={{ background: '#ffffff', borderRadius: 'var(--radius-lg)', border: '1.5px solid var(--border-refined)', padding: '3rem', marginBottom: '3rem', boxShadow: 'var(--shadow-subtle)' }}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: 'var(--primary-forest)', fontWeight: 800, fontSize: '0.85rem', textTransform: 'uppercase', marginBottom: '0.75rem' }}>
-              <MapPin size={16} /> Single-Origin Karnataka Soil
+          <div
+            style={{
+              background: '#ffffff',
+              borderRadius: '16px',
+              border: '1px solid var(--border-refined)',
+              padding: '24px',
+              marginBottom: '24px',
+              boxShadow: 'var(--shadow-subtle)',
+            }}
+          >
+            <div style={{ display: 'flex', alignItems: 'center', gap: '6px', color: 'var(--primary-forest)', fontWeight: 700, fontSize: '12px', textTransform: 'uppercase', marginBottom: '8px' }}>
+              <MapPin size={15} />
+              <span>Single-Origin Sourcing</span>
             </div>
-            <h2 style={{ fontSize: '2rem', color: 'var(--primary-forest-dark)', marginBottom: '1rem' }}>
-              Nourished by the Soil of Tiptur, Chamarajanagar & Sahyadri Foothills
+            <h2 style={{ fontSize: 'clamp(1.45rem, 3vw, 1.9rem)', color: 'var(--primary-forest-dark)', marginBottom: '10px' }}>
+              Grown in Tiptur, Chamarajanagar &amp; Chitradurga
             </h2>
-            <p style={{ color: 'var(--text-muted)', fontSize: '0.96rem', lineHeight: '1.8', marginBottom: '1.5rem' }}>
-              Our coconuts, groundnuts (shenga), sesame seeds (ellu), and safflower (kusube) are grown organically by smallholder farming families along the lush slopes of Karnataka’s Western Ghats (Tiptur, Chamarajanagar, Chitradurga, and Shivamogga). Grown without synthetic fertilizers or chemical pesticides, each seed absorbs rich volcanic soil minerals and pristine monsoon rain.
+            <p style={{ color: 'var(--text-muted)', fontSize: '14.5px', lineHeight: 1.65, marginBottom: '20px' }}>
+              Our coconuts, groundnuts, sesame seeds, and safflower come directly from partner farming families across Karnataka. Seeds are naturally sun-dried without sulfur fumigation before pressing.
             </p>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1.5rem', borderTop: '1px solid var(--border-ultra-light)', paddingTop: '1.5rem', textAlign: 'center' }}>
+
+            <div className="responsive-3col" style={{ borderTop: '1px solid var(--border-ultra-light)', paddingTop: '18px', textAlign: 'center' }}>
               <div>
-                <div style={{ fontSize: '1.8rem', fontWeight: 800, color: 'var(--wood-brown)', fontFamily: 'Cormorant Garamond, serif' }}>100%</div>
-                <div style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>Sulfur-Free Sun Drying</div>
+                <div style={{ fontSize: '1.5rem', fontWeight: 800, color: 'var(--wood-brown)', fontFamily: 'var(--font-display), sans-serif' }}>100%</div>
+                <div style={{ fontSize: '13px', color: 'var(--text-muted)' }}>Sulfur-Free Sun Drying</div>
               </div>
               <div>
-                <div style={{ fontSize: '1.8rem', fontWeight: 800, color: 'var(--primary-forest)', fontFamily: 'Cormorant Garamond, serif' }}>34 Karnataka</div>
-                <div style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>Farming Families Empowered</div>
+                <div style={{ fontSize: '1.5rem', fontWeight: 800, color: 'var(--primary-forest)', fontFamily: 'var(--font-display), sans-serif' }}>34 Families</div>
+                <div style={{ fontSize: '13px', color: 'var(--text-muted)' }}>Karnataka Partner Farms</div>
               </div>
               <div>
-                <div style={{ fontSize: '1.8rem', fontWeight: 800, color: 'var(--gold-accent)', fontFamily: 'Cormorant Garamond, serif' }}>&lt; 38°C</div>
-                <div style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>Strict Mara Ghaana Milling</div>
+                <div style={{ fontSize: '1.5rem', fontWeight: 800, color: 'var(--gold-accent)', fontFamily: 'var(--font-display), sans-serif' }}>&lt; 38°C</div>
+                <div style={{ fontSize: '13px', color: 'var(--text-muted)' }}>Cold Wooden Mill Pressing</div>
               </div>
             </div>
           </div>
 
-          {/* Story Section 2: Why Vaagai Wood Ghani */}
-          <div style={{ background: '#ffffff', borderRadius: 'var(--radius-lg)', border: '1.5px solid var(--border-refined)', padding: '3rem', marginBottom: '3.5rem', boxShadow: 'var(--shadow-subtle)' }}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: 'var(--wood-brown)', fontWeight: 800, fontSize: '0.85rem', textTransform: 'uppercase', marginBottom: '0.75rem' }}>
-              <Trees size={16} /> Heritage Craftsmanship
+          <div
+            style={{
+              background: '#ffffff',
+              borderRadius: '16px',
+              border: '1px solid var(--border-refined)',
+              padding: '24px',
+              marginBottom: '28px',
+              boxShadow: 'var(--shadow-subtle)',
+            }}
+          >
+            <div style={{ display: 'flex', alignItems: 'center', gap: '6px', color: 'var(--wood-brown)', fontWeight: 700, fontSize: '12px', textTransform: 'uppercase', marginBottom: '8px' }}>
+              <Trees size={15} />
+              <span>Traditional Mara Ghaana</span>
             </div>
-            <h2 style={{ fontSize: '2rem', color: 'var(--primary-forest-dark)', marginBottom: '1rem' }}>
-              The Living Science of the Vaagai Mara Ghaana (ಮರದ ಗಾಣ)
+            <h2 style={{ fontSize: 'clamp(1.45rem, 3vw, 1.9rem)', color: 'var(--primary-forest-dark)', marginBottom: '10px' }}>
+              Why Wooden Pressing Matters
             </h2>
-            <p style={{ color: 'var(--text-muted)', fontSize: '0.96rem', lineHeight: '1.8', marginBottom: '1.25rem' }}>
-              Our ancestors in Karnataka never used steel expellers. They crafted mortars from indigenous <em>Albizia Lebbeck</em> (Vaagai Wood / Bage Mara). Wood is a natural thermal insulator—when rotating at 14 RPM, it absorbs friction warmth, keeping the oil room-temperature.
+            <p style={{ color: 'var(--text-muted)', fontSize: '14.5px', lineHeight: 1.65, marginBottom: '10px' }}>
+              Unlike steel expellers that heat oil up to 85°C and commercial refineries that run above 200°C, wooden mortars absorb friction heat and rotate slowly at 14 RPM.
             </p>
-            <p style={{ color: 'var(--text-muted)', fontSize: '0.96rem', lineHeight: '1.8' }}>
-              Because there is zero high heat, the delicate living fatty acid matrix (such as Lauric Acid in Thengina Enne and Sesamol in Ellu Enne) remains 100% active and unburnt.
+            <p style={{ color: 'var(--text-muted)', fontSize: '14.5px', lineHeight: 1.65, margin: 0 }}>
+              The result is pure, unbleached oil with its natural aroma, Vitamin E, and healthy fatty acids intact—ready for everyday Indian cooking.
             </p>
           </div>
 
-          {/* Sourcing Call to Action */}
           <div style={{ textAlign: 'center' }}>
-            <Link href="/shop" className="btn-luxe-primary" style={{ padding: '1rem 2.5rem', fontSize: '0.95rem' }}>
-              <span>Explore Our Pure Karnataka Harvest Collection</span>
-              <ArrowRight size={18} />
+            <Link href="/shop" className="btn-luxe-primary" style={{ padding: '13px 26px', fontSize: '14px' }}>
+              <span>Explore Our Pure Oils</span>
+              <ArrowRight size={16} />
             </Link>
           </div>
         </div>
       </main>
 
       <Footer />
-      <CartDrawer />
     </div>
   );
 }

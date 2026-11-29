@@ -3,88 +3,134 @@
 import React from 'react';
 import Link from 'next/link';
 import { BrandLogo } from '@/components/ui/BrandLogo';
-import { ShieldCheck, MessageCircle } from 'lucide-react';
+import { ShieldCheck, MessageCircle, Phone, Mail } from 'lucide-react';
 
 export const Footer: React.FC = () => {
   return (
-    <footer style={{
-      background: '#152b1e',
-      color: '#d1ded7',
-      padding: '40px 16px 52px',
-      borderTop: '1px solid rgba(255, 255, 255, 0.08)',
-    }}>
-      <div style={{ maxWidth: '1160px', margin: '0 auto', textAlign: 'center' }}>
-        {/* ── Official Emblem + Wordmark (Uncropped & Centered) ── */}
-        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '16px' }}>
+    <footer
+      style={{
+        background: '#0f291c',
+        color: '#f3f4f6',
+        padding: '52px 20px 48px',
+        borderTop: '1px solid rgba(255, 255, 255, 0.1)',
+      }}
+    >
+      <div style={{ maxWidth: '1120px', margin: '0 auto', textAlign: 'center' }}>
+        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '14px' }}>
           <BrandLogo variant="light" size="lg" />
         </div>
 
-        {/* ── Official Tagline Matching Label ── */}
-        <p style={{
-          color: '#9bb0a5',
-          fontSize: '13.5px',
-          maxWidth: '520px',
-          margin: '0 auto 20px',
-          lineHeight: 1.5,
-        }}>
-          100% Pure Mara Ghaana Wood-Pressed Edible Oils crafted by the farmer families of Western Ghats in Tiptur &amp; Chamarajanagar.
+        <p
+          style={{
+            color: '#d1d5db',
+            fontSize: '14px',
+            maxWidth: '480px',
+            margin: '0 auto 18px',
+            lineHeight: 1.6,
+          }}
+        >
+          100% Pure Wood-Pressed Cooking Oils from Tiptur &amp; Chamarajanagar farmer families. Fresh, unrefined, and packed in glass bottles.
         </p>
 
-        {/* ── Quick Links ── */}
-        <div style={{
-          display: 'flex',
-          justifyContent: 'center',
-          alignItems: 'center',
-          gap: '18px',
-          flexWrap: 'wrap',
-          fontSize: '12.5px',
-          fontWeight: 600,
-          marginBottom: '20px',
-        }}>
-          <Link href="/shop" style={{ color: '#d1ded7', textDecoration: 'none' }}>Our Oils</Link>
-          <span style={{ color: 'rgba(255,255,255,0.2)' }}>•</span>
-          <Link href="/our-story" style={{ color: '#d1ded7', textDecoration: 'none' }}>Our Story</Link>
-          <span style={{ color: 'rgba(255,255,255,0.2)' }}>•</span>
-          <Link href="/our-process" style={{ color: '#d1ded7', textDecoration: 'none' }}>The Process</Link>
-          <span style={{ color: 'rgba(255,255,255,0.2)' }}>•</span>
-          <Link href="/track-batch" style={{ color: '#d1ded7', textDecoration: 'none' }}>Verify Batch</Link>
-          <span style={{ color: 'rgba(255,255,255,0.2)' }}>•</span>
+        <div
+          style={{
+            display: 'flex',
+            justifyContent: 'center',
+            alignItems: 'center',
+            gap: '12px 24px',
+            flexWrap: 'wrap',
+            fontSize: '13.5px',
+            marginBottom: '22px',
+          }}
+        >
+          <a
+            href="tel:+919845012492"
+            style={{ color: '#ffffff', display: 'inline-flex', alignItems: 'center', gap: '6px', fontWeight: 600 }}
+          >
+            <Phone size={14} />
+            <span>+91 98450 12492</span>
+          </a>
+          <a
+            href="mailto:care@snigdhaoils.com"
+            style={{ color: '#ffffff', display: 'inline-flex', alignItems: 'center', gap: '6px', fontWeight: 500 }}
+          >
+            <Mail size={14} />
+            <span>care@snigdhaoils.com</span>
+          </a>
           <a
             href="https://wa.me/919845012492?text=Hi%20Snigdha"
             target="_blank"
             rel="noopener noreferrer"
             style={{
-              color: '#9ff0c2',
+              color: '#86efac',
               display: 'inline-flex',
               alignItems: 'center',
-              gap: '4px',
-              textDecoration: 'none',
+              gap: '5px',
               fontWeight: 700,
             }}
           >
             <MessageCircle size={14} />
-            <span>WhatsApp Support</span>
+            <span>Order on WhatsApp</span>
           </a>
         </div>
 
-        {/* ── FSSAI & Legal ── */}
-        <div style={{
-          display: 'flex',
-          justifyContent: 'center',
-          alignItems: 'center',
-          gap: '6px',
-          fontSize: '11px',
-          color: '#83968c',
-          paddingTop: '16px',
-          borderTop: '1px solid rgba(255, 255, 255, 0.08)',
-          flexWrap: 'wrap',
-        }}>
-          <ShieldCheck size={13} color="#108448" />
-          <span>FSSAI Central Lic: 12423008000492</span>
+        <div
+          style={{
+            display: 'flex',
+            justifyContent: 'center',
+            alignItems: 'center',
+            gap: '12px 20px',
+            flexWrap: 'wrap',
+            fontSize: '13.5px',
+            fontWeight: 500,
+            marginBottom: '14px',
+          }}
+        >
+          <Link href="/shop" style={{ color: '#f3f4f6' }}>Our Oils</Link>
+          <Link href="/oil-guide" style={{ color: '#f3f4f6' }}>Oil Guide</Link>
+          <Link href="/our-process" style={{ color: '#f3f4f6' }}>Process</Link>
+          <Link href="/our-story" style={{ color: '#f3f4f6' }}>Our Story</Link>
+          <Link href="/track-batch" style={{ color: '#f3f4f6' }}>Verify Batch</Link>
+          <Link href="/contact" style={{ color: '#f3f4f6' }}>Contact</Link>
+        </div>
+
+        <div
+          style={{
+            display: 'flex',
+            justifyContent: 'center',
+            alignItems: 'center',
+            gap: '10px 18px',
+            flexWrap: 'wrap',
+            fontSize: '12.5px',
+            color: '#d1d5db',
+            marginBottom: '22px',
+          }}
+        >
+          <Link href="/privacy-policy" style={{ color: '#e5e7eb' }}>Privacy Policy</Link>
+          <Link href="/terms" style={{ color: '#e5e7eb' }}>Terms &amp; Conditions</Link>
+          <Link href="/disclaimer" style={{ color: '#e5e7eb' }}>Disclaimer</Link>
+          <Link href="/sitemap.xml" style={{ color: '#e5e7eb' }}>Sitemap</Link>
+        </div>
+
+        <div
+          style={{
+            display: 'flex',
+            justifyContent: 'center',
+            alignItems: 'center',
+            gap: '8px',
+            fontSize: '12px',
+            color: '#d1d5db',
+            paddingTop: '18px',
+            borderTop: '1px solid rgba(255, 255, 255, 0.12)',
+            flexWrap: 'wrap',
+          }}
+        >
+          <ShieldCheck size={14} color="#86efac" />
+          <span>FSSAI Lic: 12423008000492</span>
           <span>•</span>
-          <span>ORIGIN OF COUNTRY: INDIA</span>
+          <span>Made in India</span>
           <span>•</span>
-          <span>© 2026 Snigdha Agro Naturals. All Rights Reserved.</span>
+          <span>© 2026 Snigdha Agro Naturals</span>
         </div>
       </div>
     </footer>

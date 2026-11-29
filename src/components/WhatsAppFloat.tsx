@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 
-const WHATSAPP_NUMBER = '919XXXXXXXXX'; // ← Replace with your WhatsApp number (91 + 10-digit mobile)
+const WHATSAPP_NUMBER = '919845012492';
 const WHATSAPP_MESSAGE = encodeURIComponent(
   'Hi Snigdha! I want to know more about your wood-pressed oils. 🌿'
 );

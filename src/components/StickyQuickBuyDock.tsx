@@ -3,41 +3,27 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { PRODUCTS } from '@/data/products';
 import { useCart } from '@/context/CartContext';
-import { Check } from 'lucide-react';
+import { Check, ShoppingBag } from 'lucide-react';
 
 export const StickyQuickBuyDock: React.FC = () => {
-  const { addToCart, openCart } = useCart();
+  const { addToCart, openCart, totalCount, total, isOpen } = useCart();
   const [visible, setVisible] = useState(false);
   const [justAdded, setJustAdded] = useState(false);
   const rafRef = useRef<number | null>(null);
 
   const trioPack = PRODUCTS.find((p) => p.id === 'western-ghats-trio-pack') || PRODUCTS[0];
-  const trioVariant = trioPack?.variants?.[0] || {
-    volume: '3 x 1000ml',
-    volumeMl: 3000,
-    price: 1699,
-    originalPrice: 2049,
-    inStock: true,
-    sku: 'SNG-TRIO-3000',
-  };
+  const trioVariant = trioPack.variants[0];
 
   useEffect(() => {
-    let lastScrollY = window.scrollY;
-
     const handleScroll = () => {
       if (rafRef.current) return;
-
       rafRef.current = requestAnimationFrame(() => {
         const currentY = window.scrollY;
-        
-        // Hysteresis threshold to prevent rapid flickering around border
-        if (currentY > 320) {
+        if (currentY > 420) {
           setVisible(true);
-        } else if (currentY < 180) {
+        } else if (currentY < 260) {
           setVisible(false);
         }
-
-        lastScrollY = currentY;
         rafRef.current = null;
       });
     };
@@ -49,13 +35,18 @@ export const StickyQuickBuyDock: React.FC = () => {
     };
   }, []);
 
-  const handleBuy = () => {
+  if (isOpen) return null;
+
+  const handleClick = () => {
+    if (totalCount > 0) {
+      openCart();
+      return;
+    }
     addToCart(trioPack, trioVariant, 1);
     setJustAdded(true);
     setTimeout(() => {
       setJustAdded(false);
-      openCart();
-    }, 450);
+    }, 800);
   };
 
   return (
@@ -68,42 +59,44 @@ export const StickyQuickBuyDock: React.FC = () => {
         opacity: visible ? 1 : 0,
         visibility: visible ? 'visible' : 'hidden',
         pointerEvents: visible ? 'auto' : 'none',
-        transition: 'opacity 0.25s cubic-bezier(0.16, 1, 0.3, 1), transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.25s',
-        zIndex: 900,
+        transition: 'opacity 0.22s ease, transform 0.22s ease, visibility 0.22s',
+        zIndex: 850,
         width: 'calc(100% - 32px)',
-        maxWidth: '440px',
-        willChange: 'transform, opacity',
+        maxWidth: '400px',
       }}
     >
       <button
-        onClick={handleBuy}
-        aria-label="Quick buy Trio Pack for ₹1699"
+        type="button"
+        onClick={handleClick}
+        aria-label={totalCount > 0 ? `View bag with ${totalCount} items` : 'Quick buy Trio Pack for ₹1699'}
         style={{
           width: '100%',
-          background: justAdded ? '#108448' : '#244d36',
+          background: justAdded ? '#1e6b47' : '#1a3628',
           color: '#ffffff',
-          border: 'none',
-          borderRadius: '9999px',
-          padding: '12px 20px',
+          borderRadius: '10px',
+          padding: '13px 18px',
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'center',
           gap: '8px',
-          cursor: 'pointer',
-          fontWeight: 800,
-          fontSize: '12.5px',
-          letterSpacing: '0.04em',
-          boxShadow: '0 8px 24px rgba(18, 36, 26, 0.35)',
-          transition: 'background-color 0.2s ease, transform 0.15s ease',
+          fontWeight: 600,
+          fontSize: '13px',
+          boxShadow: '0 10px 28px rgba(17, 33, 25, 0.28)',
+          border: '1px solid rgba(255, 255, 255, 0.12)',
         }}
       >
         {justAdded ? (
           <>
             <Check size={16} strokeWidth={3} />
-            <span>Added Trio Pack to Bag!</span>
+            <span>Added Trio Pack to Bag</span>
+          </>
+        ) : totalCount > 0 ? (
+          <>
+            <ShoppingBag size={15} />
+            <span>View Bag ({totalCount}) • ₹{total}</span>
           </>
         ) : (
-          <span>QUICK BUY: 3 x 1L Trio Pack — ₹1699</span>
+          <span>Quick Buy: 3 × 1L Trio Pack — ₹1,699</span>
         )}
       </button>
     </div>

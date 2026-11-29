@@ -4,7 +4,7 @@ import React, { useState, useEffect } from 'react';
 import Image from 'next/image';
 import { PRODUCTS, Product } from '@/data/products';
 import { useCart } from '@/context/CartContext';
-import { Check, ArrowRight, Sparkles, Droplet, Heart, UtensilsCrossed, ShieldCheck, RefreshCw, Flame, Award } from 'lucide-react';
+import { Check, ArrowRight, Sparkles, Droplet, Heart, UtensilsCrossed, ShieldCheck, RefreshCw, Flame } from 'lucide-react';
 
 export const HimsStyleQuiz: React.FC = () => {
   const { addToCart } = useCart();
@@ -18,10 +18,13 @@ export const HimsStyleQuiz: React.FC = () => {
   const totalSteps = 3;
 
   useEffect(() => {
-    const savedSub = localStorage.getItem('snigdha_sub_pref');
-    if (savedSub !== null) {
-      setSubscribeDiscount(savedSub === 'true');
-    }
+    const timer = window.setTimeout(() => {
+      const savedSub = localStorage.getItem('snigdha_sub_pref');
+      if (savedSub !== null) {
+        setSubscribeDiscount(savedSub === 'true');
+      }
+    }, 0);
+    return () => window.clearTimeout(timer);
   }, []);
 
   const handleSubToggle = (val: boolean) => {
