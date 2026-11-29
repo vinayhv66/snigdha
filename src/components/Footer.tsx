@@ -51,11 +51,11 @@ export const Footer: React.FC = () => {
             <span>+91 98450 12492</span>
           </a>
           <a
-            href="mailto:care@snigdhaoils.com"
+            href="mailto:care@snigdhaorganics.com"
             style={{ color: '#ffffff', display: 'inline-flex', alignItems: 'center', gap: '6px', fontWeight: 500 }}
           >
             <Mail size={14} />
-            <span>care@snigdhaoils.com</span>
+            <span>care@snigdhaorganics.com</span>
           </a>
           <a
             href="https://wa.me/919845012492?text=Hi%20Snigdha"

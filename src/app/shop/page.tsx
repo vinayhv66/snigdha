@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description:
     'Browse cold wood-pressed Coconut, Groundnut, Sesame, Yellow Mustard, and Safflower oils in 500ml, 1L glass bottles, and 5L cans. Order directly on WhatsApp.',
   alternates: {
-    canonical: 'https://snigdhaoils.com/shop',
+    canonical: 'https://snigdhaorganics.com/shop',
   },
   robots: {
     index: true,
@@ -25,7 +25,7 @@ export default function ShopPage() {
     itemListElement: PRODUCTS.map((p, index) => ({
       '@type': 'ListItem',
       position: index + 1,
-      url: `https://snigdhaoils.com/products/${p.id}`,
+      url: `https://snigdhaorganics.com/products/${p.id}`,
       name: p.name,
     })),
   };

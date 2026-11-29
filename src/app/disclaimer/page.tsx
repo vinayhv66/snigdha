@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description:
     'Food, culinary, and informational disclaimer for Snigdha Agro Naturals wood-pressed cooking oils.',
   alternates: {
-    canonical: 'https://snigdhaoils.com/disclaimer',
+    canonical: 'https://snigdhaorganics.com/disclaimer',
   },
   robots: {
     index: true,
@@ -37,7 +37,7 @@ export default function DisclaimerPage() {
             <section>
               <h2 style={{ fontSize: '1.35rem', color: 'var(--primary-forest-dark)', marginBottom: '6px' }}>1. General Culinary Information</h2>
               <p>
-                All guides, culinary notes, nutritional tables, and oil comparisons on https://snigdhaoils.com are published in good faith for general informational and household cooking purposes only.
+                All guides, culinary notes, nutritional tables, and oil comparisons on https://snigdhaorganics.com are published in good faith for general informational and household cooking purposes only.
               </p>
             </section>
 

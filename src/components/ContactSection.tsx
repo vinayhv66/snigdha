@@ -144,7 +144,7 @@ export const ContactSection: React.FC = () => {
               </a>
 
               <a
-                href="mailto:care@snigdhaoils.com"
+                href="mailto:care@snigdhaorganics.com"
                 className="nav-item-link"
                 style={{ display: 'flex', alignItems: 'flex-start', gap: '12px' }}
               >
@@ -153,7 +153,7 @@ export const ContactSection: React.FC = () => {
                 </div>
                 <div>
                   <div style={{ fontSize: '12.5px', fontWeight: 600, color: '#4b5563' }}>Email</div>
-                  <div style={{ fontSize: '15.5px', fontWeight: 600, color: '#111827' }}>care@snigdhaoils.com</div>
+                  <div style={{ fontSize: '15.5px', fontWeight: 600, color: '#111827' }}>care@snigdhaorganics.com</div>
                 </div>
               </a>
 

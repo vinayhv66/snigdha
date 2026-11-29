@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description:
     'Learn how Snigdha partners with 34 farming families across Tiptur, Chamarajanagar, and Chitradurga to craft pure Mara Ghaana wood-pressed cooking oils.',
   alternates: {
-    canonical: 'https://snigdhaoils.com/our-story',
+    canonical: 'https://snigdhaorganics.com/our-story',
   },
   robots: {
     index: true,

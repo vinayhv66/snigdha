@@ -7,9 +7,9 @@ import { Phone, Mail, MapPin, ShieldCheck, MessageSquare, MessageCircle } from '
 export const metadata: Metadata = {
   title: 'Contact & WhatsApp Orders | Snigdha Pure Wood-Pressed Oils',
   description:
-    'Contact Snigdha Agro Naturals via WhatsApp (+91 98450 12492), phone, or email (care@snigdhaoils.com) for home orders, 5L cans, and bulk enquiries.',
+    'Contact Snigdha Agro Naturals via WhatsApp (+91 98450 12492), phone, or email (care@snigdhaorganics.com) for home orders, 5L cans, and bulk enquiries.',
   alternates: {
-    canonical: 'https://snigdhaoils.com/contact',
+    canonical: 'https://snigdhaorganics.com/contact',
   },
   robots: {
     index: true,
@@ -91,7 +91,7 @@ export default function ContactPage() {
               </a>
 
               <a
-                href="mailto:care@snigdhaoils.com"
+                href="mailto:care@snigdhaorganics.com"
                 style={{
                   background: '#ffffff',
                   borderRadius: '14px',
@@ -106,7 +106,7 @@ export default function ContactPage() {
                   <span>Email</span>
                 </div>
                 <div style={{ fontSize: '1.1rem', fontWeight: 700, color: 'var(--primary-forest-dark)' }}>
-                  care@snigdhaoils.com
+                  care@snigdhaorganics.com
                 </div>
               </a>
 

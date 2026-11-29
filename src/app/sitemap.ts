@@ -2,7 +2,7 @@ import type { MetadataRoute } from 'next';
 import { PRODUCTS } from '@/data/products';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://snigdhaoils.com';
+  const baseUrl = 'https://snigdhaorganics.com';
   const now = new Date();
 
   const staticRoutes: MetadataRoute.Sitemap = [

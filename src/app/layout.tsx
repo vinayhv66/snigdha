@@ -25,7 +25,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://snigdhaoils.com'),
+  metadataBase: new URL('https://snigdhaorganics.com'),
   title: 'Snigdha | Pure Wood-Pressed Cooking Oils from Karnataka Farms',
   description:
     'Explore pure cold wood-pressed Coconut, Groundnut, Sesame, Mustard & Safflower oils from Karnataka farms. Unrefined, chemical-free, and bottled in glass. Order directly on WhatsApp.',
@@ -40,12 +40,12 @@ export const metadata: Metadata = {
     'snigdha oils',
     'unrefined cooking oil',
   ],
-  authors: [{ name: 'Snigdha Agro Naturals', url: 'https://snigdhaoils.com' }],
+  authors: [{ name: 'Snigdha Agro Naturals', url: 'https://snigdhaorganics.com' }],
   creator: 'Snigdha Agro Naturals',
   publisher: 'Snigdha Agro Naturals',
   applicationName: 'Snigdha Pure Oils',
   alternates: {
-    canonical: 'https://snigdhaoils.com',
+    canonical: 'https://snigdhaorganics.com',
   },
   formatDetection: {
     email: false,
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
     title: 'Snigdha | Pure Wood-Pressed Cooking Oils',
     description:
       'Zero heat refining, zero hexane solvents. Freshly wood-pressed oils from Karnataka farms bottled in glass.',
-    url: 'https://snigdhaoils.com',
+    url: 'https://snigdhaorganics.com',
     siteName: 'Snigdha Pure Oils',
     images: [
       {
@@ -97,10 +97,10 @@ export default function RootLayout({
     '@graph': [
       {
         '@type': 'Organization',
-        '@id': 'https://snigdhaoils.com/#organization',
+        '@id': 'https://snigdhaorganics.com/#organization',
         name: 'Snigdha Agro Naturals',
-        url: 'https://snigdhaoils.com',
-        logo: 'https://snigdhaoils.com/assets/images/user_emblem_tight.png',
+        url: 'https://snigdhaorganics.com',
+        logo: 'https://snigdhaorganics.com/assets/images/user_emblem_tight.png',
         description:
           'Producers of pure wood-pressed cooking oils sourced directly from Karnataka farmer families.',
         telephone: '+91-9845012492',
@@ -120,11 +120,11 @@ export default function RootLayout({
       },
       {
         '@type': 'WebSite',
-        '@id': 'https://snigdhaoils.com/#website',
-        url: 'https://snigdhaoils.com',
+        '@id': 'https://snigdhaorganics.com/#website',
+        url: 'https://snigdhaorganics.com',
         name: 'Snigdha Pure Wood-Pressed Oils',
         publisher: {
-          '@id': 'https://snigdhaoils.com/#organization',
+          '@id': 'https://snigdhaorganics.com/#organization',
         },
       },
     ],

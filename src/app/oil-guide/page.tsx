@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   description:
     'Compare wood-pressed Groundnut, Safflower, Yellow Mustard, Sesame, and Coconut oils by smoke point, cooking uses, and taste for everyday Indian meals.',
   alternates: {
-    canonical: 'https://snigdhaoils.com/oil-guide',
+    canonical: 'https://snigdhaorganics.com/oil-guide',
   },
   robots: {
     index: true,

@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description:
     'Privacy Policy for Snigdha Agro Naturals explaining information collection, cookies, Google AdSense advertising disclosures, and contact enquiry handling.',
   alternates: {
-    canonical: 'https://snigdhaoils.com/privacy-policy',
+    canonical: 'https://snigdhaorganics.com/privacy-policy',
   },
   robots: {
     index: true,
@@ -37,7 +37,7 @@ export default function PrivacyPolicyPage() {
             <section>
               <h2 style={{ fontSize: '1.35rem', color: 'var(--primary-forest-dark)', marginBottom: '6px' }}>1. Information We Collect</h2>
               <p>
-                Snigdha Agro Naturals (&ldquo;Snigdha&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo;) operates https://snigdhaoils.com as an informational and product showcase website. We do not collect online card or payment credentials on this website. When you contact us via our enquiry form, email (care@snigdhaoils.com), phone, or WhatsApp (+91 98450 12492), we use the name, phone number, email address, or delivery details you voluntarily provide solely to respond to your enquiry or fulfill your WhatsApp order.
+                Snigdha Agro Naturals (&ldquo;Snigdha&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo;) operates https://snigdhaorganics.com as an informational and product showcase website. We do not collect online card or payment credentials on this website. When you contact us via our enquiry form, email (care@snigdhaorganics.com), phone, or WhatsApp (+91 98450 12492), we use the name, phone number, email address, or delivery details you voluntarily provide solely to respond to your enquiry or fulfill your WhatsApp order.
               </p>
             </section>
 
@@ -77,8 +77,8 @@ export default function PrivacyPolicyPage() {
               <h2 style={{ fontSize: '1.35rem', color: 'var(--primary-forest-dark)', marginBottom: '6px' }}>5. Your Rights &amp; Contact</h2>
               <p>
                 You may request access to, correction of, or deletion of any personal details you have shared with us by writing to{' '}
-                <a href="mailto:care@snigdhaoils.com" style={{ color: 'var(--primary-forest)', textDecoration: 'underline' }}>
-                  care@snigdhaoils.com
+                <a href="mailto:care@snigdhaorganics.com" style={{ color: 'var(--primary-forest)', textDecoration: 'underline' }}>
+                  care@snigdhaorganics.com
                 </a>{' '}
                 or visiting our <Link href="/contact" style={{ color: 'var(--primary-forest)', textDecoration: 'underline' }}>Contact page</Link>.
               </p>

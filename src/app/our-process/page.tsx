@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description:
     'Discover how Snigdha extracts unrefined cooking oils using sun-dried seeds, hardwood Mara Ghaana mills below 38°C, and natural cotton cloth filtration.',
   alternates: {
-    canonical: 'https://snigdhaoils.com/our-process',
+    canonical: 'https://snigdhaorganics.com/our-process',
   },
   robots: {
     index: true,

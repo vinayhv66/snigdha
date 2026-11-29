@@ -6,9 +6,9 @@ import { Footer } from '@/components/Footer';
 export const metadata: Metadata = {
   title: 'Terms & Conditions | Snigdha Pure Wood-Pressed Oils',
   description:
-    'Terms and Conditions governing the use of snigdhaoils.com, product information, WhatsApp orders, and intellectual property of Snigdha Agro Naturals.',
+    'Terms and Conditions governing the use of snigdhaorganics.com, product information, WhatsApp orders, and intellectual property of Snigdha Agro Naturals.',
   alternates: {
-    canonical: 'https://snigdhaoils.com/terms',
+    canonical: 'https://snigdhaorganics.com/terms',
   },
   robots: {
     index: true,
@@ -37,7 +37,7 @@ export default function TermsPage() {
             <section>
               <h2 style={{ fontSize: '1.35rem', color: 'var(--primary-forest-dark)', marginBottom: '6px' }}>1. Acceptance of Terms</h2>
               <p>
-                By accessing and browsing https://snigdhaoils.com, you agree to comply with these Terms &amp; Conditions and all applicable laws of India. If you do not agree with any part of these terms, please discontinue use of this website.
+                By accessing and browsing https://snigdhaorganics.com, you agree to comply with these Terms &amp; Conditions and all applicable laws of India. If you do not agree with any part of these terms, please discontinue use of this website.
               </p>
             </section>
 
@@ -66,8 +66,8 @@ export default function TermsPage() {
               <h2 style={{ fontSize: '1.35rem', color: 'var(--primary-forest-dark)', marginBottom: '6px' }}>5. Governing Law &amp; Contact</h2>
               <p>
                 These terms are governed by the laws of India, with jurisdiction in Karnataka. For questions, contact us at{' '}
-                <a href="mailto:care@snigdhaoils.com" style={{ color: 'var(--primary-forest)', textDecoration: 'underline' }}>
-                  care@snigdhaoils.com
+                <a href="mailto:care@snigdhaorganics.com" style={{ color: 'var(--primary-forest)', textDecoration: 'underline' }}>
+                  care@snigdhaorganics.com
                 </a>{' '}
                 or visit our <Link href="/contact" style={{ color: 'var(--primary-forest)', textDecoration: 'underline' }}>Contact page</Link>.
               </p>

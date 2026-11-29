@@ -33,12 +33,12 @@ export async function generateMetadata({
     title: `${product.name} (${product.subtitle}) | Snigdha Pure Oils`,
     description: `${product.shortDesc} Available in ${product.variants.map((v) => v.volume).join(', ')}. Pressed in wooden mills in ${product.origin}.`,
     alternates: {
-      canonical: `https://snigdhaoils.com/products/${product.id}`,
+      canonical: `https://snigdhaorganics.com/products/${product.id}`,
     },
     openGraph: {
       title: `${product.name} | Snigdha Pure Wood-Pressed Oils`,
       description: product.shortDesc,
-      url: `https://snigdhaoils.com/products/${product.id}`,
+      url: `https://snigdhaorganics.com/products/${product.id}`,
       images: [{ url: product.image, width: 1200, height: 1200, alt: product.name }],
     },
     robots: {
@@ -66,7 +66,7 @@ export default async function ProductDetailPage({
     '@context': 'https://schema.org',
     '@type': 'Product',
     name: product.name,
-    image: `https://snigdhaoils.com${product.image}`,
+    image: `https://snigdhaorganics.com${product.image}`,
     description: product.longDesc,
     brand: {
       '@type': 'Brand',
@@ -77,7 +77,7 @@ export default async function ProductDetailPage({
       price: String(defaultVariant.price),
       priceCurrency: 'INR',
       availability: 'https://schema.org/InStock',
-      url: `https://snigdhaoils.com/products/${product.id}`,
+      url: `https://snigdhaorganics.com/products/${product.id}`,
     },
     aggregateRating: {
       '@type': 'AggregateRating',

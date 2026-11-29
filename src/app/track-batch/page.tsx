@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description:
     'Enter the batch code on your Snigdha wood-pressed oil bottle to verify farm origin, harvest date, pressing date, and FSSAI purity details.',
   alternates: {
-    canonical: 'https://snigdhaoils.com/track-batch',
+    canonical: 'https://snigdhaorganics.com/track-batch',
   },
   robots: {
     index: true,

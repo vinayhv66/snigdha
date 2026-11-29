@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   description:
     'Explore 100% pure cold wood-pressed Coconut, Groundnut, Sesame, Mustard & Safflower oils from Karnataka farms. Pressed below 38°C, bottled in glass, order via WhatsApp.',
   alternates: {
-    canonical: 'https://snigdhaoils.com',
+    canonical: 'https://snigdhaorganics.com',
   },
   robots: {
     index: true,
