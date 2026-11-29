@@ -52,6 +52,9 @@ export const metadata: Metadata = {
     address: false,
     telephone: false,
   },
+  verification: {
+    google: 'SLzu6dhx4eYFcuNJTOLPMMrPfSg0-XcgWk00LfuYmNA',
+  },
   openGraph: {
     title: 'Snigdha | Pure Wood-Pressed Cooking Oils',
     description:
