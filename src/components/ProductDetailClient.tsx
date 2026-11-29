@@ -10,7 +10,7 @@ export const ProductDetailClient: React.FC<{ product: Product }> = ({ product })
   );
 
   const whatsappUrl =
-    'https://wa.me/919845012492?text=' +
+    'https://wa.me/916360914244?text=' +
     encodeURIComponent(
       `Hi Snigdha, I would like to order ${product.name} (${selectedVariant.volume}) - ₹${selectedVariant.price}.`
     );
@@ -57,7 +57,7 @@ export const ProductDetailClient: React.FC<{ product: Product }> = ({ product })
         </a>
 
         <a
-          href="tel:+919845012492"
+          href="tel:+916360914244"
           style={{
             background: '#ffffff',
             color: '#171c1c',
@@ -72,7 +72,7 @@ export const ProductDetailClient: React.FC<{ product: Product }> = ({ product })
           }}
         >
           <Phone size={15} />
-          <span>Call +91 98450 12492</span>
+          <span>Call +91 63609 14244</span>
         </a>
       </div>
     </>

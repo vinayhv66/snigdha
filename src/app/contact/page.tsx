@@ -7,7 +7,7 @@ import { Phone, Mail, MapPin, ShieldCheck, MessageSquare, MessageCircle } from '
 export const metadata: Metadata = {
   title: 'Contact & WhatsApp Orders | Snigdha Pure Wood-Pressed Oils',
   description:
-    'Contact Snigdha Agro Naturals via WhatsApp (+91 98450 12492), phone, or email (care@snigdhaorganics.com) for home orders, 5L cans, and bulk enquiries.',
+    'Contact Snigdha Agro Naturals via WhatsApp (+91 63609 14244), phone, or email (care@snigdhaorganics.com) for home orders, 5L cans, and bulk enquiries.',
   alternates: {
     canonical: 'https://snigdhaorganics.com/contact',
   },
@@ -47,7 +47,7 @@ export default function ContactPage() {
           <div className="responsive-pdp-grid" style={{ gap: '24px' }}>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '14px' }}>
               <a
-                href="https://wa.me/919845012492?text=Hi%20Snigdha"
+                href="https://wa.me/916360914244?text=Hi%20Snigdha"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{
@@ -63,7 +63,7 @@ export default function ContactPage() {
                   <span>WhatsApp Orders &amp; Support</span>
                 </div>
                 <div style={{ fontSize: '1.35rem', fontWeight: 700, fontFamily: 'var(--font-display), sans-serif' }}>
-                  +91 98450 12492
+                  +91 63609 14244
                 </div>
                 <p style={{ fontSize: '13.5px', color: '#e5e7eb', marginTop: '4px', marginBottom: 0 }}>
                   Mon – Sat: 9:00 AM – 7:00 PM IST • Tap to chat on WhatsApp
@@ -71,7 +71,7 @@ export default function ContactPage() {
               </a>
 
               <a
-                href="tel:+919845012492"
+                href="tel:+916360914244"
                 style={{
                   background: '#ffffff',
                   borderRadius: '14px',
@@ -86,7 +86,7 @@ export default function ContactPage() {
                   <span>Phone Call</span>
                 </div>
                 <div style={{ fontSize: '1.15rem', fontWeight: 700, color: 'var(--primary-forest-dark)' }}>
-                  +91 98450 12492
+                  +91 63609 14244
                 </div>
               </a>
 

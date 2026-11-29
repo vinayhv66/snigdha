@@ -5,7 +5,7 @@ import { Phone, Mail, MapPin, Clock, MessageCircle, ShieldCheck } from 'lucide-r
 
 export const ContactSection: React.FC = () => {
   const whatsappUrl =
-    'https://wa.me/919845012492?text=' +
+    'https://wa.me/916360914244?text=' +
     encodeURIComponent('Hi Snigdha, I would like to place an order or enquire about your wood-pressed oils.');
 
   const steps = [
@@ -111,7 +111,7 @@ export const ContactSection: React.FC = () => {
               }}
             >
               <MessageCircle size={17} color="#14532d" />
-              <span>Message +91 98450 12492</span>
+              <span>Message +91 63609 14244</span>
             </a>
           </div>
 
@@ -130,7 +130,7 @@ export const ContactSection: React.FC = () => {
           >
             <div style={{ display: 'flex', flexDirection: 'column', gap: '18px' }}>
               <a
-                href="tel:+919845012492"
+                href="tel:+916360914244"
                 className="nav-item-link"
                 style={{ display: 'flex', alignItems: 'flex-start', gap: '12px' }}
               >
@@ -139,7 +139,7 @@ export const ContactSection: React.FC = () => {
                 </div>
                 <div>
                   <div style={{ fontSize: '12.5px', fontWeight: 600, color: '#4b5563' }}>Phone &amp; WhatsApp</div>
-                  <div style={{ fontSize: '15.5px', fontWeight: 700, color: '#111827' }}>+91 98450 12492</div>
+                  <div style={{ fontSize: '15.5px', fontWeight: 700, color: '#111827' }}>+91 63609 14244</div>
                 </div>
               </a>
 

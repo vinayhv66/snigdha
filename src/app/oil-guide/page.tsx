@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 
 export default function OilGuidePage() {
   const whatsappUrl =
-    'https://wa.me/919845012492?text=' +
+    'https://wa.me/916360914244?text=' +
     encodeURIComponent('Hi Snigdha, can you help me pick the right wood-pressed oil for my kitchen?');
 
   return (

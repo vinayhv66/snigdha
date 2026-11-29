@@ -44,11 +44,11 @@ export const Footer: React.FC = () => {
           }}
         >
           <a
-            href="tel:+919845012492"
+            href="tel:+916360914244"
             style={{ color: '#ffffff', display: 'inline-flex', alignItems: 'center', gap: '6px', fontWeight: 600 }}
           >
             <Phone size={14} />
-            <span>+91 98450 12492</span>
+            <span>+91 63609 14244</span>
           </a>
           <a
             href="mailto:care@snigdhaorganics.com"
@@ -58,7 +58,7 @@ export const Footer: React.FC = () => {
             <span>care@snigdhaorganics.com</span>
           </a>
           <a
-            href="https://wa.me/919845012492?text=Hi%20Snigdha"
+            href="https://wa.me/916360914244?text=Hi%20Snigdha"
             target="_blank"
             rel="noopener noreferrer"
             style={{

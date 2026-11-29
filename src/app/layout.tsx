@@ -103,10 +103,10 @@ export default function RootLayout({
         logo: 'https://snigdhaorganics.com/assets/images/user_emblem_tight.png',
         description:
           'Producers of pure wood-pressed cooking oils sourced directly from Karnataka farmer families.',
-        telephone: '+91-9845012492',
+        telephone: '+91-6360914244',
         contactPoint: {
           '@type': 'ContactPoint',
-          telephone: '+91-9845012492',
+          telephone: '+91-6360914244',
           contactType: 'Customer Service',
           areaServed: 'IN',
           availableLanguage: ['English', 'Kannada', 'Hindi'],

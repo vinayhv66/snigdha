@@ -18,7 +18,7 @@ const USE_CASES: Record<string, string> = {
 
 const getWhatsAppOrderUrl = (productName: string, volume: string, price: number) => {
   const msg = `Hi Snigdha, I would like to order ${productName} (${volume}) - ₹${price}. Please share availability.`;
-  return `https://wa.me/919845012492?text=${encodeURIComponent(msg)}`;
+  return `https://wa.me/916360914244?text=${encodeURIComponent(msg)}`;
 };
 
 export const SignatureCollection: React.FC<SignatureCollectionProps> = ({ onQuickView }) => {

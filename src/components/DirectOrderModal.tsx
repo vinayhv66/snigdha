@@ -53,7 +53,7 @@ Payment: ${paymentMethod === 'upi' ? 'UPI' : 'Cash on Delivery'}
 Name: ${name || 'Customer'}
 Phone: ${phone || 'N/A'}
 Address: ${address || 'Will share on WhatsApp'}`;
-    window.open(`https://wa.me/919845012492?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+    window.open(`https://wa.me/916360914244?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
   };
 
   const handleResetAndClose = () => {

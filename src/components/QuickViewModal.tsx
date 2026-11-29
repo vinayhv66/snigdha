@@ -20,7 +20,7 @@ export const QuickViewModal: React.FC<QuickViewModalProps> = ({ product, onClose
 
   const currentVar = selectedVariant || product.variants[0];
   const whatsappUrl =
-    'https://wa.me/919845012492?text=' +
+    'https://wa.me/916360914244?text=' +
     encodeURIComponent(
       `Hi Snigdha, I would like to order ${product.name} (${currentVar.volume}) - ₹${currentVar.price}.`
     );

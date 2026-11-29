@@ -7,7 +7,7 @@ import { MessageCircle, ArrowRight } from 'lucide-react';
 
 export const LuxeProductHero: React.FC = () => {
   const whatsappUrl =
-    'https://wa.me/919845012492?text=' +
+    'https://wa.me/916360914244?text=' +
     encodeURIComponent('Hi Snigdha, I would like to order wood-pressed cooking oils.');
 
   return (

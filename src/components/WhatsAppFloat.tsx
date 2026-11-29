@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 
-const WHATSAPP_NUMBER = '919845012492';
+const WHATSAPP_NUMBER = '916360914244';
 const WHATSAPP_MESSAGE = encodeURIComponent(
   'Hi Snigdha! I want to know more about your wood-pressed oils. 🌿'
 );

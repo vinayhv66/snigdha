@@ -25,7 +25,7 @@ export const FAQSection: React.FC = () => {
     },
     {
       q: 'How do I place an order?',
-      a: 'Simply tap any "Order on WhatsApp" button or message +91 98450 12492 with your chosen oil, pack size, and delivery address. Our team confirms dispatch directly with you via WhatsApp.',
+      a: 'Simply tap any "Order on WhatsApp" button or message +91 63609 14244 with your chosen oil, pack size, and delivery address. Our team confirms dispatch directly with you via WhatsApp.',
     },
   ];
 

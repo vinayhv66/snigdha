@@ -124,7 +124,7 @@ export const TrackBatchClient: React.FC = () => {
           <AlertCircle size={32} color="#b91c1c" style={{ margin: '0 auto 10px' }} />
           <h2 style={{ fontSize: '1.25rem', color: '#111827', marginBottom: '6px' }}>Batch Not Found</h2>
           <p style={{ fontSize: '14px', color: '#374151', margin: 0 }}>
-            We couldn&apos;t match &ldquo;{batchCodeInput}&rdquo;. Try one of the sample codes above or message your bottle photo on WhatsApp (+91 98450 12492).
+            We couldn&apos;t match &ldquo;{batchCodeInput}&rdquo;. Try one of the sample codes above or message your bottle photo on WhatsApp (+91 63609 14244).
           </p>
         </div>
       ) : currentBatch ? (

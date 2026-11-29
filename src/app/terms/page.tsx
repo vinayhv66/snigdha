@@ -44,7 +44,7 @@ export default function TermsPage() {
             <section>
               <h2 style={{ fontSize: '1.35rem', color: 'var(--primary-forest-dark)', marginBottom: '6px' }}>2. Product Information &amp; WhatsApp Orders</h2>
               <p>
-                This website provides product specifications, origin details, and indicative retail pricing for Snigdha wood-pressed oils. No automated online checkout or payment processing occurs on this site. All orders are confirmed directly via WhatsApp (+91 98450 12492) or phone, subject to fresh batch availability and serviceable delivery locations.
+                This website provides product specifications, origin details, and indicative retail pricing for Snigdha wood-pressed oils. No automated online checkout or payment processing occurs on this site. All orders are confirmed directly via WhatsApp (+91 63609 14244) or phone, subject to fresh batch availability and serviceable delivery locations.
               </p>
             </section>
 

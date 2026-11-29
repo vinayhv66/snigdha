@@ -37,7 +37,7 @@ export default function PrivacyPolicyPage() {
             <section>
               <h2 style={{ fontSize: '1.35rem', color: 'var(--primary-forest-dark)', marginBottom: '6px' }}>1. Information We Collect</h2>
               <p>
-                Snigdha Agro Naturals (&ldquo;Snigdha&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo;) operates https://snigdhaorganics.com as an informational and product showcase website. We do not collect online card or payment credentials on this website. When you contact us via our enquiry form, email (care@snigdhaorganics.com), phone, or WhatsApp (+91 98450 12492), we use the name, phone number, email address, or delivery details you voluntarily provide solely to respond to your enquiry or fulfill your WhatsApp order.
+                Snigdha Agro Naturals (&ldquo;Snigdha&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo;) operates https://snigdhaorganics.com as an informational and product showcase website. We do not collect online card or payment credentials on this website. When you contact us via our enquiry form, email (care@snigdhaorganics.com), phone, or WhatsApp (+91 63609 14244), we use the name, phone number, email address, or delivery details you voluntarily provide solely to respond to your enquiry or fulfill your WhatsApp order.
               </p>
             </section>
 

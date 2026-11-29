@@ -72,7 +72,7 @@ export default function Home() {
         name: 'How do I place an order?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Simply tap any Order on WhatsApp button or message +91 98450 12492 with your chosen oil, pack size, and delivery address.',
+          text: 'Simply tap any Order on WhatsApp button or message +91 63609 14244 with your chosen oil, pack size, and delivery address.',
         },
       },
     ],
