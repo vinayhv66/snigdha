@@ -72,6 +72,26 @@ export const Footer: React.FC = () => {
             <MessageCircle size={14} />
             <span>Order on WhatsApp</span>
           </a>
+          <a
+            href="https://www.instagram.com/snigdhaorganics/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Snigdha Organics on Instagram"
+            style={{ color: '#ffffff', display: 'inline-flex', alignItems: 'center', gap: '5px', fontWeight: 600 }}
+          >
+            <span aria-hidden="true" style={{ fontSize: '13px', fontWeight: 800 }}>IG</span>
+            <span>Instagram</span>
+          </a>
+          <a
+            href="https://www.facebook.com/share/1GhBHWh6MJ/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Snigdha Organics on Facebook"
+            style={{ color: '#ffffff', display: 'inline-flex', alignItems: 'center', gap: '5px', fontWeight: 600 }}
+          >
+            <span aria-hidden="true" style={{ fontSize: '13px', fontWeight: 800 }}>f</span>
+            <span>Facebook</span>
+          </a>
         </div>
 
         <div

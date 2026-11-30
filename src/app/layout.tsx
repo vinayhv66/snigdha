@@ -107,6 +107,10 @@ export default function RootLayout({
         description:
           'Producers of pure wood-pressed cooking oils sourced directly from Karnataka farmer families.',
         telephone: '+91-6360914244',
+        sameAs: [
+          'https://www.instagram.com/snigdhaorganics/',
+          'https://www.facebook.com/share/1GhBHWh6MJ/',
+        ],
         contactPoint: {
           '@type': 'ContactPoint',
           telephone: '+91-6360914244',
