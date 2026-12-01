@@ -5,9 +5,9 @@ import { Footer } from '@/components/Footer';
 import { ShopCatalogClient } from '@/components/ShopCatalogClient';
 
 export const metadata: Metadata = {
-  title: 'All Wood-Pressed Oils & Prices | Snigdha Pure Oils',
+  title: 'Coconut Oil Price & Wood-Pressed Coconut Oil | Snigdha',
   description:
-    'Browse cold wood-pressed Coconut, Groundnut, Sesame, Yellow Mustard, and Safflower oils in 500ml, 1L glass bottles, and 5L cans. Order directly on WhatsApp.',
+    'Buy pure, virgin and cold-pressed coconut oil for cooking, hair and skin. Check 500ml and 1 litre coconut oil prices and 5L cans, delivered across Karnataka.',
   alternates: {
     canonical: 'https://snigdhaorganics.com/shop',
   },

@@ -30,8 +30,12 @@ export async function generateMetadata({
   }
 
   return {
-    title: `${product.name} (${product.subtitle}) | Snigdha Pure Oils`,
-    description: `${product.shortDesc} Available in ${product.variants.map((v) => v.volume).join(', ')}. Pressed in wooden mills in ${product.origin}.`,
+    title: product.id === 'wood-pressed-coconut-oil'
+      ? 'Wood-Pressed Coconut Oil in Thirthahalli – 1L ₹649 | Snigdha'
+      : `${product.name} (${product.subtitle}) | Snigdha Pure Oils`,
+    description: product.id === 'wood-pressed-coconut-oil'
+      ? 'Pure thengina enne (ತೆಂಗಿನ ಎಣ್ಣೆ), cold wood-pressed coconut oil for cooking, hair and skin. 500 ml, 1 L and 5 L glass packs from Thirthahalli, Karnataka.'
+      : `${product.shortDesc} Available in ${product.variants.map((v) => v.volume).join(', ')}. Pressed in wooden mills in ${product.origin}.`,
     alternates: {
       canonical: `https://snigdhaorganics.com/products/${product.id}`,
     },
@@ -78,13 +82,6 @@ export default async function ProductDetailPage({
       priceCurrency: 'INR',
       availability: 'https://schema.org/InStock',
       url: `https://snigdhaorganics.com/products/${product.id}`,
-    },
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: String(product.rating),
-      reviewCount: String(product.reviewsCount),
-      bestRating: '5',
-      worstRating: '1',
     },
   };
 

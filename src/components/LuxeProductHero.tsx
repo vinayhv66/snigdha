@@ -51,9 +51,9 @@ export const LuxeProductHero: React.FC = () => {
                 letterSpacing: '-0.025em',
               }}
             >
-              Pure Wood-Pressed Oils for Everyday Indian Cooking
+              Pure Wood-Pressed Coconut & Cooking Oils in Karnataka
               <br />
-              <span lang="kn" style={{ fontSize: '0.72em', color: '#14532d', fontWeight: 700 }}>ಶುದ್ಧ ಮರದ ಗಾಣ ಎಣ್ಣೆ — ಪ್ರತಿದಿನದ ಪಾಕಶಾಲೆಗೆ</span>
+              <span lang="kn" style={{ fontSize: '0.72em', color: '#14532d', fontWeight: 700 }}>ತೀರ್ಥಹಳ್ಳಿಯ ಶುದ್ಧ ಮರದ ಗಾಣ ಎಣ್ಣೆ — ಪ್ರತಿದಿನದ ಪಾಕಶಾಲೆಗೆ</span>
             </h1>
 
             <p

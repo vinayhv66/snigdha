@@ -27,6 +27,14 @@ export const FAQSection: React.FC = () => {
       q: 'How do I place an order?',
       a: 'Simply tap any "Order on WhatsApp" button or message +91 63609 14244 with your chosen oil, pack size, and delivery address. Our team confirms dispatch directly with you via WhatsApp.',
     },
+    {
+      q: 'Is Snigdha Coconut Oil suitable for cooking, hair and skin?',
+      a: 'Yes. Snigdha cold wood-pressed coconut oil is an edible, unrefined virgin coconut oil for daily cooking, hair massage and skin care. Store it in a cool, dry place and warm the glass bottle gently if it solidifies in winter.',
+    },
+    {
+      q: 'What is the coconut oil 1 litre price?',
+      a: 'The 1000ml Snigdha cold wood-pressed coconut oil is currently priced at ₹649. Visit the coconut oil product page or confirm the latest pack price through WhatsApp.',
+    },
   ];
 
   return (

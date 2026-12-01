@@ -6,9 +6,9 @@ import { Footer } from '@/components/Footer';
 import { Flame, ArrowRight, MessageCircle } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Indian Kitchen Cooking Oil Guide | Snigdha Pure Oils',
+  title: 'Coconut Oil for Cooking, Hair & Skin Guide | Snigdha',
   description:
-    'Choose the right wood-pressed oil for cooking in Karnataka. Compare coconut, groundnut, sesame, mustard, and safflower oils. ತೆಂಗಿನ ಎಣ್ಣೆ, ಶೇಂಗಾ ಎಣ್ಣೆ, ಎಳ್ಳೆಣ್ಣೆ, ಸಾಸಿವೆ ಎಣ್ಣೆ ಮತ್ತು ಕುಸುಬೆ ಎಣ್ಣೆ.',
+    'Learn how to choose pure and cold-pressed coconut oil for cooking, hair care, skin care and daily use in Karnataka. Compare wood-pressed coconut oil and other traditional oils.',
   alternates: {
     canonical: 'https://snigdhaorganics.com/oil-guide',
   },

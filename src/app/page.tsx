@@ -8,9 +8,9 @@ import { FAQSection } from '@/components/FAQSection';
 import { Footer } from '@/components/Footer';
 
 export const metadata: Metadata = {
-  title: 'Wood-Pressed Oil in Thirthahalli, Karnataka | Snigdha Pure Oils',
+  title: 'Wood-Pressed Coconut Oil in Thirthahalli | Snigdha',
   description:
-    'Buy pure wood-pressed Coconut, Groundnut, Sesame, Mustard & Safflower oil in Thirthahalli and across Karnataka. Cold-pressed below 38°C, unrefined, and packed in glass bottles. ತೆಂಗಿನ ಎಣ್ಣೆ, ಶೇಂಗಾ ಎಣ್ಣೆ, ಎಳ್ಳೆಣ್ಣೆ ಮತ್ತು ಸಾಸಿವೆ ಎಣ್ಣೆ.',
+    'Buy pure wood-pressed coconut oil in Thirthahalli and across Karnataka. Cold-pressed, virgin coconut oil for cooking, hair and skin in 500 ml, 1 L and 5 L glass packs. ತೆಂಗಿನ ಎಣ್ಣೆ, ಕೊಡಗೊಂಡಿ ಎಣ್ಣೆ.',
   alternates: {
     canonical: 'https://snigdhaorganics.com',
   },
@@ -73,6 +73,22 @@ export default function Home() {
         acceptedAnswer: {
           '@type': 'Answer',
           text: 'Simply tap any Order on WhatsApp button or message +91 63609 14244 with your chosen oil, pack size, and delivery address.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Can coconut oil be used for face and overnight skin care?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Pure, unrefined coconut oil can be used for facial massage or overnight skin care by people who tolerate it. Patch test first, use a small amount, and avoid it if it causes clogged pores or irritation.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'What is the price of pure virgin coconut oil?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Snigdha 500ml pure virgin wood-pressed coconut oil is ₹349 and the 1000ml pack is ₹649. The 5L edible coconut oil can is ₹2999.',
         },
       },
     ],

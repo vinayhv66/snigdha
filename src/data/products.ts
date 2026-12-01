@@ -56,9 +56,9 @@ export const PRODUCTS: Product[] = [
     badge: 'Bestseller',
     badgeType: 'green',
     category: 'coconut',
-    tagline: 'Fresh coconut oil pressed in wooden mills by Malnad-region farmers',
-    shortDesc: 'Pure coconut oil made from sun-dried Thirthahalli-region coconuts. Fresh natural aroma with zero chemicals and zero heat.',
-    longDesc: 'Made from fresh, sun-dried coconuts from the Thirthahalli and Malnad region. Crushed slowly in traditional wooden mills without heat. Naturally pure for daily cooking, hair care, and baby massage.',
+    tagline: 'Pure cold-pressed virgin coconut oil for cooking, hair and skin',
+    shortDesc: 'Pure, edible cold-pressed coconut oil for daily cooking, coconut oil for hair, coconut oil for face and coconut oil for skin. Naturally pressed below 38°C in the Malnad region.',
+    longDesc: 'Made from fresh, sun-dried coconuts from the Thirthahalli and Malnad region, this pure virgin coconut oil is slowly crushed in traditional wooden mills. It is suitable as edible coconut oil for cooking, for hair massage and as a natural coconut oil for face and skin care.',
     variants: [
       { volume: '500 ml', volumeMl: 500, price: 349, originalPrice: 420, inStock: true, sku: 'SNG-COC-500' },
       { volume: '1000 ml', volumeMl: 1000, price: 649, originalPrice: 799, inStock: true, sku: 'SNG-COC-1000' },
