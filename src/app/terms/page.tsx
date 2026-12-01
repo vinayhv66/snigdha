@@ -6,7 +6,7 @@ import { Footer } from '@/components/Footer';
 export const metadata: Metadata = {
   title: 'Terms & Conditions | Snigdha Pure Wood-Pressed Oils',
   description:
-    'Terms and Conditions governing the use of snigdhaorganics.com, product information, WhatsApp orders, and intellectual property of Snigdha Agro Naturals.',
+    'Terms and Conditions governing the use of snigdhaorganics.com, product information, WhatsApp orders, and intellectual property of Snigdha Organics.',
   alternates: {
     canonical: 'https://snigdhaorganics.com/terms',
   },
@@ -29,7 +29,7 @@ export default function TermsPage() {
               Terms &amp; Conditions
             </h1>
             <p style={{ fontSize: '13.5px', color: 'var(--text-light)' }}>
-              Last updated: November 2026 • Snigdha Agro Naturals
+              Last updated: November 2026 • Snigdha Organics
             </p>
           </div>
 
@@ -58,7 +58,7 @@ export default function TermsPage() {
             <section>
               <h2 style={{ fontSize: '1.35rem', color: 'var(--primary-forest-dark)', marginBottom: '6px' }}>4. Intellectual Property</h2>
               <p>
-                All brand emblems, photography, written guides, and layout elements published on this website belong to Snigdha Agro Naturals and may not be copied, republished, or redistributed for commercial use without prior written permission.
+                All brand emblems, photography, written guides, and layout elements published on this website belong to Snigdha Organics and may not be copied, republished, or redistributed for commercial use without prior written permission.
               </p>
             </section>
 

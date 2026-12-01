@@ -6,7 +6,7 @@ import { Footer } from '@/components/Footer';
 export const metadata: Metadata = {
   title: 'Disclaimer | Snigdha Pure Wood-Pressed Oils',
   description:
-    'Food, culinary, and informational disclaimer for Snigdha Agro Naturals wood-pressed cooking oils.',
+    'Food, culinary, and informational disclaimer for Snigdha Organics wood-pressed cooking oils.',
   alternates: {
     canonical: 'https://snigdhaorganics.com/disclaimer',
   },
@@ -29,7 +29,7 @@ export default function DisclaimerPage() {
               Disclaimer
             </h1>
             <p style={{ fontSize: '13.5px', color: 'var(--text-light)' }}>
-              Snigdha Agro Naturals • FSSAI Central Lic: 12423008000492
+              Snigdha Organics • FSSAI Central Lic: 12423008000492
             </p>
           </div>
 

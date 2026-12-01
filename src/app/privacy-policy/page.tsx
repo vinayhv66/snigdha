@@ -6,7 +6,7 @@ import { Footer } from '@/components/Footer';
 export const metadata: Metadata = {
   title: 'Privacy Policy | Snigdha Pure Wood-Pressed Oils',
   description:
-    'Privacy Policy for Snigdha Agro Naturals explaining information collection, cookies, Google AdSense advertising disclosures, and contact enquiry handling.',
+    'Privacy Policy for Snigdha Organics explaining information collection, cookies, Google AdSense advertising disclosures, and contact enquiry handling.',
   alternates: {
     canonical: 'https://snigdhaorganics.com/privacy-policy',
   },
@@ -29,7 +29,7 @@ export default function PrivacyPolicyPage() {
               Privacy Policy
             </h1>
             <p style={{ fontSize: '13.5px', color: 'var(--text-light)' }}>
-              Last updated: November 2026 • Snigdha Agro Naturals
+              Last updated: November 2026 • Snigdha Organics
             </p>
           </div>
 
@@ -37,7 +37,7 @@ export default function PrivacyPolicyPage() {
             <section>
               <h2 style={{ fontSize: '1.35rem', color: 'var(--primary-forest-dark)', marginBottom: '6px' }}>1. Information We Collect</h2>
               <p>
-                Snigdha Agro Naturals (&ldquo;Snigdha&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo;) operates https://snigdhaorganics.com as an informational and product showcase website. We do not collect online card or payment credentials on this website. When you contact us via our enquiry form, email (care@snigdhaorganics.com), phone, or WhatsApp (+91 63609 14244), we use the name, phone number, email address, or delivery details you voluntarily provide solely to respond to your enquiry or fulfill your WhatsApp order.
+                Snigdha Organics (&ldquo;Snigdha&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo;) operates https://snigdhaorganics.com as an informational and product showcase website. We do not collect online card or payment credentials on this website. When you contact us via our enquiry form, email (care@snigdhaorganics.com), phone, or WhatsApp (+91 63609 14244), we use the name, phone number, email address, or delivery details you voluntarily provide solely to respond to your enquiry or fulfill your WhatsApp order.
               </p>
             </section>
 

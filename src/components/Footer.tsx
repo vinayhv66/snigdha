@@ -150,7 +150,7 @@ export const Footer: React.FC = () => {
           <span>•</span>
           <span>Made in India</span>
           <span>•</span>
-          <span>© 2026 Snigdha Agro Naturals</span>
+          <span>© 2026 Snigdha Organics</span>
         </div>
       </div>
     </footer>

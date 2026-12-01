@@ -61,9 +61,9 @@ export const metadata: Metadata = {
     'coconut oil price',
     'coconut oil 1 litre price',
   ],
-  authors: [{ name: 'Snigdha Agro Naturals', url: 'https://snigdhaorganics.com' }],
-  creator: 'Snigdha Agro Naturals',
-  publisher: 'Snigdha Agro Naturals',
+  authors: [{ name: 'Snigdha Organics', url: 'https://snigdhaorganics.com' }],
+  creator: 'Snigdha Organics',
+  publisher: 'Snigdha Organics',
   applicationName: 'Snigdha Pure Oils',
   alternates: {
     canonical: 'https://snigdhaorganics.com',
@@ -122,7 +122,7 @@ export default function RootLayout({
       {
         '@type': 'Organization',
         '@id': 'https://snigdhaorganics.com/#organization',
-        name: 'Snigdha Agro Naturals',
+        name: 'Snigdha Organics',
         url: 'https://snigdhaorganics.com',
         logo: 'https://snigdhaorganics.com/assets/images/user_emblem_tight.png',
         description:
@@ -158,7 +158,7 @@ export default function RootLayout({
       {
         '@type': 'LocalBusiness',
         '@id': 'https://snigdhaorganics.com/#business',
-        name: 'Snigdha Agro Naturals',
+        name: 'Snigdha Organics',
         url: 'https://snigdhaorganics.com',
         telephone: '+91-6360914244',
         email: 'care@snigdhaorganics.com',

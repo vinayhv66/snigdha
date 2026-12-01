@@ -7,7 +7,7 @@ import { Phone, Mail, MapPin, ShieldCheck, MessageSquare, MessageCircle } from '
 export const metadata: Metadata = {
   title: 'Contact & WhatsApp Orders | Snigdha Pure Wood-Pressed Oils',
   description:
-    'Contact Snigdha Agro Naturals via WhatsApp (+91 63609 14244), phone, or email (care@snigdhaorganics.com) for home orders, 5L cans, and bulk enquiries.',
+    'Contact Snigdha Organics via WhatsApp (+91 63609 14244), phone, or email (care@snigdhaorganics.com) for home orders, 5L cans, and bulk enquiries.',
   alternates: {
     canonical: 'https://snigdhaorganics.com/contact',
   },
@@ -125,7 +125,7 @@ export default function ContactPage() {
                   <span>Pressing &amp; Bottling Unit</span>
                 </div>
                 <div style={{ fontSize: '13.5px', color: 'var(--text-dark)', lineHeight: 1.6 }}>
-                  Snigdha Agro Naturals, Thirthahalli, Malnad Region, Karnataka – 577432, India.
+                  Snigdha Organics, Thirthahalli, Malnad Region, Karnataka – 577432, India.
                 </div>
                 <div style={{ marginTop: '12px', paddingTop: '10px', borderTop: '1px solid var(--border-ultra-light)', fontSize: '12.5px', color: 'var(--primary-forest)', fontWeight: 700, display: 'flex', alignItems: 'center', gap: '6px' }}>
                   <ShieldCheck size={14} />

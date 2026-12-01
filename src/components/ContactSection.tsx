@@ -164,7 +164,7 @@ export const ContactSection: React.FC = () => {
                 <div>
                   <div style={{ fontSize: '12.5px', fontWeight: 600, color: '#4b5563' }}>Pressing &amp; Bottling Unit</div>
                   <div style={{ fontSize: '14px', color: '#111827', lineHeight: 1.5 }}>
-                    Snigdha Agro Naturals, Thirthahalli, Malnad Region, Karnataka – 577432
+                    Snigdha Organics, Thirthahalli, Malnad Region, Karnataka – 577432
                   </div>
                 </div>
               </div>
