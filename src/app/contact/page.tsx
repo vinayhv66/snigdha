@@ -41,6 +41,7 @@ export default function ContactPage() {
             </h1>
             <p style={{ color: 'var(--text-muted)', fontSize: '15px', maxWidth: '580px', margin: '0 auto' }}>
               For home orders, 5L cans, or bulk kitchen enquiries, message us directly on WhatsApp or reach out below.
+              <br /><span lang="kn">ಮನೆಕೆಲಸಕ್ಕಾಗಿ ಎಣ್ಣೆ ಅಥವಾ ದೊಡ್ಡ ಕ್ಯಾನ್ ಬೇಕೆಂದರೆ WhatsApp ಮೂಲಕ ಸಂಪರ್ಕಿಸಿ.</span>
             </p>
           </div>
 

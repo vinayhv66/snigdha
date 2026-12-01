@@ -8,7 +8,7 @@ import { Flame, ArrowRight, MessageCircle } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'Indian Kitchen Cooking Oil Guide | Snigdha Pure Oils',
   description:
-    'Compare wood-pressed Groundnut, Safflower, Yellow Mustard, Sesame, and Coconut oils by smoke point, cooking uses, and taste for everyday Indian meals.',
+    'Choose the right wood-pressed oil for cooking in Karnataka. Compare coconut, groundnut, sesame, mustard, and safflower oils. ತೆಂಗಿನ ಎಣ್ಣೆ, ಶೇಂಗಾ ಎಣ್ಣೆ, ಎಳ್ಳೆಣ್ಣೆ, ಸಾಸಿವೆ ಎಣ್ಣೆ ಮತ್ತು ಕುಸುಬೆ ಎಣ್ಣೆ.',
   alternates: {
     canonical: 'https://snigdhaorganics.com/oil-guide',
   },

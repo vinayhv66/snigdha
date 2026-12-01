@@ -10,7 +10,7 @@ import { Footer } from '@/components/Footer';
 export const metadata: Metadata = {
   title: 'Wood-Pressed Oil in Thirthahalli, Karnataka | Snigdha Pure Oils',
   description:
-    'Buy pure wood-pressed Coconut, Groundnut, Sesame, Mustard & Safflower oil in Thirthahalli and across Karnataka. Cold-pressed below 38°C, unrefined, and packed in glass bottles.',
+    'Buy pure wood-pressed Coconut, Groundnut, Sesame, Mustard & Safflower oil in Thirthahalli and across Karnataka. Cold-pressed below 38°C, unrefined, and packed in glass bottles. ತೆಂಗಿನ ಎಣ್ಣೆ, ಶೇಂಗಾ ಎಣ್ಣೆ, ಎಳ್ಳೆಣ್ಣೆ ಮತ್ತು ಸಾಸಿವೆ ಎಣ್ಣೆ.',
   alternates: {
     canonical: 'https://snigdhaorganics.com',
   },

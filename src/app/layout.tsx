@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://snigdhaorganics.com'),
   title: 'Snigdha | Wood-Pressed Oil in Thirthahalli, Karnataka | Malnad Region',
   description:
-    'Buy 100% pure wood-pressed Coconut, Groundnut, Sesame, Mustard & Safflower oil from Thirthahalli, Malnad region, Karnataka. Cold-pressed below 38°C, unrefined, bottled in glass, and delivered across Karnataka.',
+    'Buy 100% pure wood-pressed Coconut, Groundnut, Sesame, Mustard & Safflower oil from Thirthahalli, Malnad region, Karnataka. Cold-pressed below 38°C, unrefined, bottled in glass, and delivered across Karnataka. ತೀರ್ಥಹಳ್ಳಿ ಮಲ್ನಾಡಿನ ಶುದ್ಧ ಮರದಕಲ್ಲು ಎಣ್ಣೆ — ಕೇವಲ 38°C ಕೆಳಗೆ ಪ್ರೆಸ್ ಮಾಡಲಾಗಿದೆ.',
   keywords: [
     'wood pressed oil thirthahalli',
     'wood pressed oil in thirthahalli',
@@ -41,6 +41,11 @@ export const metadata: Metadata = {
     'ellu enne wood pressed',
     'snigdha oils',
     'unrefined cooking oil',
+    'ಕನ್ನಡ ಮರುವೆಣ್ಣೆ',
+    'ತೀರ್ಥಹಳ್ಳಿ ಮರದ ಎಣ್ಣೆ',
+    'ತೀರ್ಥಹಳ್ಳಿ ಕೊಬ್ಬರಿ ಎಣ್ಣೆ',
+    'ತೆಂಗಿನ ಎಣ್ಣೆ ತೀರ್ಥಹಳ್ಳಿ',
+    'ಶೇಂಗಾ ಎಣ್ಣೆ ಕರ್ನಾಟಕ',
   ],
   authors: [{ name: 'Snigdha Agro Naturals', url: 'https://snigdhaorganics.com' }],
   creator: 'Snigdha Agro Naturals',

@@ -64,6 +64,7 @@ export default function OurStoryPage() {
             </h2>
             <p style={{ color: 'var(--text-muted)', fontSize: '14.5px', lineHeight: 1.65, marginBottom: '20px' }}>
               Our coconuts, groundnuts, sesame seeds, and safflower come directly from partner farming families across the Malnad region of Karnataka. Seeds are naturally sun-dried before pressing.
+              <br /><span lang="kn">ತೀರ್ಥಹಳ್ಳಿ ಮತ್ತು ಮಲ್ನಾಡಿನ ರೈತ ಕುಟುಂಬಗಳಿಂದ ತೆಂಗಿನಕಾಯಿ, ಶೇಂಗಾ, ಎಳ್ಳು ಮತ್ತು ಕುಸುಬೆ ಬೀಜವನ್ನು ನೇರವಾಗಿ ಪಡೆಯಲಾಗುತ್ತದೆ.</span>
             </p>
 
             <div className="responsive-3col" style={{ borderTop: '1px solid var(--border-ultra-light)', paddingTop: '18px', textAlign: 'center' }}>

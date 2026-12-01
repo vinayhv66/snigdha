@@ -52,6 +52,8 @@ export const LuxeProductHero: React.FC = () => {
               }}
             >
               Pure Wood-Pressed Oils for Everyday Indian Cooking
+              <br />
+              <span style={{ fontSize: '0.72em', color: '#14532d', fontWeight: 700 }}>ಶುದ್ಧ ಮರದಕಲ್ಲು ಎಣ್ಣೆ — ಪ್ರತಿದಿನದ ಪಾಕಶಾಲೆಗೆ</span>
             </h1>
 
             <p
@@ -64,6 +66,7 @@ export const LuxeProductHero: React.FC = () => {
               }}
             >
               Pressed slowly below 38°C in traditional wooden mills with zero refining or hexane chemicals. Packed fresh in glass bottles—order directly on WhatsApp.
+              <br /><span lang="kn">ಸಾವಯವ ಬೀಜ ಮತ್ತು ತೆಂಗಿನಕಾಯಿ — ಶುದ್ಧ ಮರದ ಗಾಣದಲ್ಲಿ ನಿಧಾನವಾಗಿ ಹಿಂಡಿ.</span>
             </p>
 
             <div className="hero-cta-row">
