@@ -7,8 +7,8 @@
    ========================================================================== */
 
 @font-face {
-  font-family: 'Gokak Kannada';
-  src: url('/fonts/Kar-Vi-Kru-Gokak.ttf') format('truetype');
+  font-family: 'Nudi 16';
+  src: url('/fonts/Nudi-16-e.ttf') format('truetype');
   font-display: swap;
   font-style: normal;
   font-weight: 400 900;
@@ -377,7 +377,7 @@ img {
 }
 
 [lang='kn'] {
-  font-family: 'Gokak Kannada', sans-serif;
+  font-family: 'Nudi 16', sans-serif;
 }
 
 @media (max-width: 767px) {
