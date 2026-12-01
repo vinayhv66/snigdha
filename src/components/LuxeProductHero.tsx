@@ -53,7 +53,7 @@ export const LuxeProductHero: React.FC = () => {
             >
               Pure Wood-Pressed Oils for Everyday Indian Cooking
               <br />
-              <span style={{ fontSize: '0.72em', color: '#14532d', fontWeight: 700 }}>ಶುದ್ಧ ಮರದ ಗಾಣ ಎಣ್ಣೆ — ಪ್ರತಿದಿನದ ಪಾಕಶಾಲೆಗೆ</span>
+              <span lang="kn" style={{ fontSize: '0.72em', color: '#14532d', fontWeight: 700 }}>ಶುದ್ಧ ಮರದ ಗಾಣ ಎಣ್ಣೆ — ಪ್ರತಿದಿನದ ಪಾಕಶಾಲೆಗೆ</span>
             </h1>
 
             <p
