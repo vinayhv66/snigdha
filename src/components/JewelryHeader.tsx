@@ -12,7 +12,6 @@ export const JewelryHeader: React.FC = () => {
     { href: '/shop', label: 'Our Oils' },
     { href: '/oil-guide', label: 'Oil Guide' },
     { href: '/our-process', label: 'Process' },
-    { href: '/track-batch', label: 'Verify Batch' },
     { href: '/contact', label: 'Contact' },
   ];
 
@@ -156,7 +155,6 @@ export const JewelryHeader: React.FC = () => {
               { href: '/oil-guide', label: 'Oil Guide' },
               { href: '/our-process', label: 'Our Process' },
               { href: '/our-story', label: 'Our Story' },
-              { href: '/track-batch', label: 'Verify Batch' },
               { href: '/contact', label: 'Contact Details' },
             ].map((item) => (
               <Link

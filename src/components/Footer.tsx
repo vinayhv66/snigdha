@@ -111,7 +111,6 @@ export const Footer: React.FC = () => {
           <Link href="/oil-guide" style={{ color: '#f3f4f6' }}>Oil Guide</Link>
           <Link href="/our-process" style={{ color: '#f3f4f6' }}>Process</Link>
           <Link href="/our-story" style={{ color: '#f3f4f6' }}>Our Story</Link>
-          <Link href="/track-batch" style={{ color: '#f3f4f6' }}>Verify Batch</Link>
           <Link href="/contact" style={{ color: '#f3f4f6' }}>Contact</Link>
         </div>
 
