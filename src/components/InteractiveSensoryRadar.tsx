@@ -13,7 +13,7 @@ export const InteractiveSensoryRadar: React.FC = () => {
   const sensoryData = [
     {
       product: PRODUCTS[0], // Coconut
-      aroma: 'Subtle Tropical Sun-Dried Tiptur Copra',
+      aroma: 'Subtle Tropical Sun-Dried Thirthahalli Copra',
       flavor: 'Buttery, Sweet, Clean Finish',
       color: 'Crystal Clear (Pure Virgin Thengina Enne)',
       smokeTemp: 177,

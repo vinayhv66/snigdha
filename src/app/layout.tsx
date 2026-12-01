@@ -26,13 +26,15 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://snigdhaorganics.com'),
-  title: 'Snigdha | Pure Wood-Pressed Cooking Oils from Karnataka Farms',
+  title: 'Snigdha | Wood-Pressed Oil in Thirthahalli, Karnataka | Malnad Region',
   description:
-    'Explore pure cold wood-pressed Coconut, Groundnut, Sesame, Mustard & Safflower oils from Karnataka farms. Unrefined, chemical-free, and bottled in glass. Order directly on WhatsApp.',
+    'Buy 100% pure wood-pressed Coconut, Groundnut, Sesame, Mustard & Safflower oil from Thirthahalli, Malnad region, Karnataka. Cold-pressed below 38°C, unrefined, bottled in glass, and delivered across Karnataka.',
   keywords: [
+    'wood pressed oil thirthahalli',
+    'wood pressed oil in thirthahalli',
+    'wood pressed coconut oil thirthahalli',
+    'cold pressed oil karnataka',
     'wood pressed oil karnataka',
-    'cold pressed coconut oil',
-    'wood pressed groundnut oil',
     'mara ghaana oil bangalore',
     'thengina enne',
     'shenga enne karnataka',
@@ -58,7 +60,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Snigdha | Pure Wood-Pressed Cooking Oils',
     description:
-      'Zero heat refining, zero hexane solvents. Freshly wood-pressed oils from Karnataka farms bottled in glass.',
+      'Zero heat refining, zero hexane solvents. Freshly wood-pressed oils from the Malnad region bottled in glass.',
     url: 'https://snigdhaorganics.com',
     siteName: 'Snigdha Pure Oils',
     images: [
@@ -76,7 +78,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Snigdha | Pure Wood-Pressed Cooking Oils',
     description:
-      'Freshly pressed in wooden mills by Karnataka farmers. Unrefined, chemical-free, lab-tested.',
+      'Freshly pressed in wooden mills from Malnad-region farms. Unrefined, chemical-free, lab-tested.',
     images: ['/assets/images/authentic_coconut.jpg'],
   },
   robots: {
@@ -105,7 +107,7 @@ export default function RootLayout({
         url: 'https://snigdhaorganics.com',
         logo: 'https://snigdhaorganics.com/assets/images/user_emblem_tight.png',
         description:
-          'Producers of pure wood-pressed cooking oils sourced directly from Karnataka farmer families.',
+          'Producers of pure wood-pressed cooking oils sourced directly from Malnad-region farming families.',
         telephone: '+91-6360914244',
         sameAs: [
           'https://www.instagram.com/snigdhaorganics/',
@@ -120,7 +122,7 @@ export default function RootLayout({
         },
         address: {
           '@type': 'PostalAddress',
-          addressLocality: 'Tiptur & Chamarajanagar',
+          addressLocality: 'Thirthahalli, Malnad Region',
           addressRegion: 'Karnataka',
           addressCountry: 'IN',
         },

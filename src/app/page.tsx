@@ -8,9 +8,9 @@ import { FAQSection } from '@/components/FAQSection';
 import { Footer } from '@/components/Footer';
 
 export const metadata: Metadata = {
-  title: 'Snigdha | Pure Wood-Pressed Cooking Oils from Karnataka Farms',
+  title: 'Wood-Pressed Oil in Thirthahalli, Karnataka | Snigdha Pure Oils',
   description:
-    'Explore 100% pure cold wood-pressed Coconut, Groundnut, Sesame, Mustard & Safflower oils from Karnataka farms. Pressed below 38°C, bottled in glass, order via WhatsApp.',
+    'Buy pure wood-pressed Coconut, Groundnut, Sesame, Mustard & Safflower oil in Thirthahalli and across Karnataka. Cold-pressed below 38°C, unrefined, and packed in glass bottles.',
   alternates: {
     canonical: 'https://snigdhaorganics.com',
   },
@@ -30,7 +30,7 @@ export default function Home() {
     {
       num: '02',
       title: 'Single-Origin & Zero Hexane',
-      desc: 'Pure sun-dried seeds and coconuts from Karnataka farms. No chemical solvents, bleaching, or blending.',
+      desc: 'Pure sun-dried seeds and coconuts from the Malnad region. No chemical solvents, bleaching, or blending.',
     },
     {
       num: '03',

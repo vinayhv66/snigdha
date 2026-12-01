@@ -29,7 +29,7 @@ export const Footer: React.FC = () => {
             lineHeight: 1.6,
           }}
         >
-          100% Pure Wood-Pressed Cooking Oils from Tiptur &amp; Chamarajanagar farmer families. Fresh, unrefined, and packed in glass bottles.
+          100% Pure Wood-Pressed Cooking Oils sourced from the Malnad region. Fresh, unrefined, and packed in glass bottles.
         </p>
 
         <div

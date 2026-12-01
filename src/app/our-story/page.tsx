@@ -5,9 +5,9 @@ import { Footer } from '@/components/Footer';
 import { Trees, Heart, MapPin, ArrowRight } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Our Story & Partner Karnataka Farmers | Snigdha Pure Oils',
+  title: 'Our Story & Malnad Region Farmers | Snigdha Pure Oils',
   description:
-    'Learn how Snigdha partners with 34 farming families across Tiptur, Chamarajanagar, and Chitradurga to craft pure Mara Ghaana wood-pressed cooking oils.',
+    'Learn how Snigdha partners with farming families across the Malnad region to craft pure Mara Ghaana wood-pressed cooking oils.',
   alternates: {
     canonical: 'https://snigdhaorganics.com/our-story',
   },
@@ -27,7 +27,7 @@ export default function OurStoryPage() {
           <div style={{ textAlign: 'center', marginBottom: '36px' }}>
             <span className="luxe-tag">
               <Heart size={13} color="var(--wood-brown)" />
-              <span>Karnataka Farmers &amp; Craft</span>
+              <span>Malnad Region Farmers &amp; Craft</span>
             </span>
             <h1
               style={{
@@ -38,7 +38,7 @@ export default function OurStoryPage() {
                 lineHeight: 1.15,
               }}
             >
-              Real Cooking Oil, Straight From Karnataka Farms
+              Real Cooking Oil, Straight From the Malnad Region
             </h1>
             <p style={{ color: 'var(--text-muted)', fontSize: '15.5px', maxWidth: '640px', margin: '0 auto' }}>
               We started Snigdha with one straightforward goal: replace heavily refined, hexane-extracted supermarket oils with fresh, honest wood-pressed oils made by local farming families.
@@ -60,10 +60,10 @@ export default function OurStoryPage() {
               <span>Single-Origin Sourcing</span>
             </div>
             <h2 style={{ fontSize: 'clamp(1.45rem, 3vw, 1.9rem)', color: 'var(--primary-forest-dark)', marginBottom: '10px' }}>
-              Grown in Tiptur, Chamarajanagar &amp; Chitradurga
+              Grown Across the Malnad Region
             </h2>
             <p style={{ color: 'var(--text-muted)', fontSize: '14.5px', lineHeight: 1.65, marginBottom: '20px' }}>
-              Our coconuts, groundnuts, sesame seeds, and safflower come directly from partner farming families across Karnataka. Seeds are naturally sun-dried without sulfur fumigation before pressing.
+              Our coconuts, groundnuts, sesame seeds, and safflower come directly from partner farming families across the Malnad region of Karnataka. Seeds are naturally sun-dried before pressing.
             </p>
 
             <div className="responsive-3col" style={{ borderTop: '1px solid var(--border-ultra-light)', paddingTop: '18px', textAlign: 'center' }}>
@@ -73,7 +73,7 @@ export default function OurStoryPage() {
               </div>
               <div>
                 <div style={{ fontSize: '1.5rem', fontWeight: 800, color: 'var(--primary-forest)', fontFamily: 'var(--font-display), sans-serif' }}>34 Families</div>
-                <div style={{ fontSize: '13px', color: 'var(--text-muted)' }}>Karnataka Partner Farms</div>
+                <div style={{ fontSize: '13px', color: 'var(--text-muted)' }}>Malnad Region Partner Farms</div>
               </div>
               <div>
                 <div style={{ fontSize: '1.5rem', fontWeight: 800, color: 'var(--gold-accent)', fontFamily: 'var(--font-display), sans-serif' }}>&lt; 38°C</div>

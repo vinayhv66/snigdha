@@ -10,9 +10,9 @@ export const ProcessTimeline: React.FC = () => {
     {
       num: '01',
       title: 'Farmer Harvest',
-      subtitle: 'From Karnataka Farms',
+      subtitle: 'From the Malnad Region',
       tag: 'Fresh Harvest',
-      desc: 'Handpicked organic coconuts and seeds from local Karnataka farmers in Tiptur, Chamarajanagar & Shivamogga.',
+      desc: 'Handpicked organic coconuts and seeds from local Malnad-region farmers across Karnataka.',
       icon: <Sparkles size={24} color="var(--primary-forest)" />,
       metric: '100% Traceable',
     },

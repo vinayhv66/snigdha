@@ -19,7 +19,7 @@ export const OrderDetailsSection: React.FC = () => {
     }
     setTrackedStatus({
       type: 'ok',
-      text: `Order #${cleaned.toUpperCase()} • Packed fresh at our Tiptur mill. Live courier tracking link is sent via WhatsApp on dispatch.`,
+      text: `Order #${cleaned.toUpperCase()} • Packed fresh in Thirthahalli, Malnad Region. Live courier tracking link is sent via WhatsApp on dispatch.`,
     });
   };
 

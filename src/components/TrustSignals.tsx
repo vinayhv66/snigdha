@@ -31,7 +31,7 @@ export const TrustSignals: React.FC = () => {
     },
     {
       stat: 'Direct',
-      label: 'Karnataka Farmers',
+      label: 'Malnad Region Farmers',
       sublabel: 'Fair Trade & Honest',
       icon: <HeartHandshake size={20} color="var(--primary-emerald)" />,
     },

@@ -104,11 +104,11 @@ export const ComparisonMatrix: React.FC = () => {
           </table>
         </div>
 
-        {/* Helpful Karnataka Kitchen Tip Banner */}
+        {/* Helpful Malnad Kitchen Tip Banner */}
         <div style={{ marginTop: '2rem', background: 'var(--gold-subtle)', border: '1px solid var(--border-gold)', borderRadius: 'var(--radius-md)', padding: '1.25rem 1.75rem', display: 'flex', alignItems: 'center', gap: '1rem' }}>
           <Info size={24} color="var(--gold-accent)" style={{ flexShrink: 0 }} />
           <p style={{ fontSize: '0.88rem', color: 'var(--wood-brown-dark)', margin: 0, lineHeight: '1.6' }}>
-            <strong>The Karnataka Kitchen Rule of Thumb:</strong> Because Mara Ghaana oils are dense with natural viscosity and unstripped lipids, you need <strong>25% to 30% less oil</strong> per dish compared to refined water-thin oils. One spoon of Snigdha goes much further in your daily oggarane and palya.
+            <strong>The Malnad Kitchen Rule of Thumb:</strong> Because Mara Ghaana oils are dense with natural viscosity and unstripped lipids, you need <strong>25% to 30% less oil</strong> per dish compared to refined water-thin oils. One spoon of Snigdha goes much further in your daily oggarane and palya.
           </p>
         </div>
       </div>

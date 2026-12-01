@@ -37,7 +37,7 @@ export const LuxeProductHero: React.FC = () => {
                 marginBottom: '16px',
               }}
             >
-              Wood-Pressed in Karnataka • Small Batches
+              Wood-Pressed in the Malnad Region • Small Batches
             </div>
 
             <h1
@@ -107,7 +107,7 @@ export const LuxeProductHero: React.FC = () => {
               <span className="hero-dot">•</span>
               <span>Glass Bottles Only</span>
               <span className="hero-dot">•</span>
-              <span>Tiptur &amp; Chamarajanagar</span>
+              <span>Malnad Region, Karnataka</span>
             </div>
           </div>
 

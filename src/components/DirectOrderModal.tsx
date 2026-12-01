@@ -155,7 +155,7 @@ Address: ${address || 'Will share on WhatsApp'}`;
               Order Confirmed!
             </h3>
             <p style={{ fontSize: '13.5px', color: '#526058', marginBottom: '18px' }}>
-              Thank you, <strong>{name}</strong>. Your freshly pressed oil will be packed and dispatched from Tiptur. Updates will be sent to <strong>{phone}</strong>.
+              Thank you, <strong>{name}</strong>. Your freshly pressed oil will be packed and dispatched from Thirthahalli, Malnad Region. Updates will be sent to <strong>{phone}</strong>.
             </p>
             <div
               style={{

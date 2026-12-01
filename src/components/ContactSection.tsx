@@ -11,7 +11,7 @@ export const ContactSection: React.FC = () => {
   const steps = [
     { num: '01', text: 'Pick your oil and pack size (500 ml, 1L, or 5L can).' },
     { num: '02', text: 'Send your delivery address and PIN code on WhatsApp.' },
-    { num: '03', text: 'Confirm directly with our team—packed fresh at our Tiptur mill.' },
+    { num: '03', text: 'Confirm directly with our team—packed fresh in Thirthahalli, Malnad Region.' },
   ];
 
   return (
@@ -164,7 +164,7 @@ export const ContactSection: React.FC = () => {
                 <div>
                   <div style={{ fontSize: '12.5px', fontWeight: 600, color: '#4b5563' }}>Pressing &amp; Bottling Unit</div>
                   <div style={{ fontSize: '14px', color: '#111827', lineHeight: 1.5 }}>
-                    Snigdha Agro Naturals, Chamarajanagar Organic Belt &amp; Tiptur Mill, Karnataka – 571313
+                    Snigdha Agro Naturals, Thirthahalli, Malnad Region, Karnataka – 577432
                   </div>
                 </div>
               </div>

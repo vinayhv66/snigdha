@@ -387,7 +387,7 @@ export const CartDrawer: React.FC = () => {
                 </div>
                 <h3 style={{ fontSize: '1.4rem', color: '#13281c', marginBottom: '6px' }}>Order Confirmed!</h3>
                 <p style={{ fontSize: '13.5px', color: '#526058', marginBottom: '16px' }}>
-                  Thank you, <strong>{customerName || 'there'}</strong>! Your wood-pressed oils are being packed fresh in Tiptur and will dispatch within 24 hours.
+                  Thank you, <strong>{customerName || 'there'}</strong>! Your wood-pressed oils are being packed fresh in Thirthahalli and will dispatch within 24 hours.
                 </p>
                 <div style={{ background: '#faf8f4', padding: '10px', borderRadius: '10px', fontSize: '12.5px', color: '#142019', fontWeight: 700, marginBottom: '16px' }}>
                   Total: ₹{total} (UPI / Cash on Delivery)
