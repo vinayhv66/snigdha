@@ -30,7 +30,7 @@ export const Footer: React.FC = () => {
           }}
         >
           100% Pure Wood-Pressed Cooking Oils sourced from the Malnad region. Fresh, unrefined, and packed in glass bottles.
-          <br /><span lang="kn">ಮಲ್ನಾಡಿನ ರೈತ ಕುಟುಂಬಗಳಿಂದ ನೇರವಾಗಿ — ಶುದ್ಧ ಮರದಕಲ್ಲು ಎಣ್ಣೆ.</span>
+          <br /><span lang="kn">ಮಲ್ನಾಡಿನ ರೈತ ಕುಟುಂಬಗಳಿಂದ ನೇರವಾಗಿ — ಶುದ್ಧ ಮರದ ಗಾಣ ಎಣ್ಣೆ.</span>
         </p>
 
         <div

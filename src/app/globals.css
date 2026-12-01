@@ -6,6 +6,14 @@
             Deep Emerald (#14532d), Warm Amber (#b45309), Charcoal Ink (#111827)
    ========================================================================== */
 
+@font-face {
+  font-family: 'Gokak Kannada';
+  src: url('/fonts/Kar-Vi-Kru-Gokak.ttf') format('truetype');
+  font-display: swap;
+  font-style: normal;
+  font-weight: 400 900;
+}
+
 :root {
   --primary-forest: #14532d;
   --primary-forest-dark: #0f291c;
@@ -366,6 +374,10 @@ img {
   display: block;
   position: relative;
   overflow: hidden;
+}
+
+[lang='kn'] {
+  font-family: 'Gokak Kannada', sans-serif;
 }
 
 @media (max-width: 767px) {
